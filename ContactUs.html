@@ -367,15 +367,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     //   });
     // }
 
-    // const contactForm = document.getElementById('contact-form');
-    // const formSuccess = document.getElementById('form-success');
-    // if (contactForm && formSuccess) {
-    //   contactForm.addEventListener('submit', (e) => {
-    //     e.preventDefault();
-    //     formSuccess.classList.remove('hidden');
-    //     contactForm.reset();
-    //   });
-    // }
+    const contactForm = document.getElementById('contact-form');
+    const formSuccess = document.getElementById('form-success');
+    if (contactForm && formSuccess) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        formSuccess.classList.remove('hidden');
+        contactForm.reset();
+      });
+    }
 
 const contactForm = document.getElementById('contact-form');
 const formSuccess = document.getElementById('form-success');
