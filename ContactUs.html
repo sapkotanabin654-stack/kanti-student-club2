@@ -183,27 +183,27 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <form id="contact-form" class="flex flex-col gap-5">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
-                    <span data-design-text-token="label-md" class="font-label text-label-md text-dark-blue">Full Name</span>
-                    <input type="text" required placeholder="Enter your full name" class="w-full rounded-md border border-light-outline-variant bg-club-white px-4 py-2.5 font-body text-body-md text-ink-text placeholder:text-light-outline focus:border-primary-blue focus:ring-2 focus:ring-primary-blue/30 focus:outline-none">
+<span data-design-text-token="label-md" class="font-label text-label-md text-dark-blue">Full Name</span>
+<input type="text" name="full_name" required placeholder="Enter your full name" class="w-full rounded-md border border-light-outline-variant bg-club-white px-4 py-2.5 font-body text-body-md text-ink-text placeholder:text-light-outline focus:border-primary-blue focus:ring-2 focus:ring-primary-blue/30 focus:outline-none">
                   </label>
 
                   <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
                     <span data-design-text-token="label-md" class="font-label text-label-md text-dark-blue">Email Address</span>
                     <div class="relative flex items-center">
                       <span aria-hidden="true" class="material-symbols-outlined absolute left-3.5 text-light-outline text-title-md">mail</span>
-                      <input type="email" required inputmode="email" placeholder="you@student.kanti.edu" class="w-full rounded-md border border-light-outline-variant bg-club-white pl-10 pr-4 py-2.5 font-body text-body-md text-ink-text placeholder:text-light-outline focus:border-primary-blue focus:ring-2 focus:ring-primary-blue/30 focus:outline-none">
+                      <input type="email" name="email" required inputmode="email" placeholder="you@student.kanti.edu" class="w-full rounded-md border border-light-outline-variant bg-club-white pl-10 pr-4 py-2.5 font-body text-body-md text-ink-text placeholder:text-light-outline focus:border-primary-blue focus:ring-2 focus:ring-primary-blue/30 focus:outline-none">
                     </div>
                   </label>
                 </div>
 
                 <label class="flex flex-col gap-1.5">
                   <span data-design-text-token="label-md" class="font-label text-label-md text-dark-blue">Subject</span>
-                  <input type="text" required placeholder="Event inquiry, club membership, suggestion..." class="w-full rounded-md border border-light-outline-variant bg-club-white px-4 py-2.5 font-body text-body-md text-ink-text placeholder:text-light-outline focus:border-primary-blue focus:ring-2 focus:ring-primary-blue/30 focus:outline-none">
+               <input type="text" name="subject" required placeholder="Event inquiry, club membership, suggestion..." class="w-full rounded-md border border-light-outline-variant bg-club-white px-4 py-2.5 font-body text-body-md text-ink-text placeholder:text-light-outline focus:border-primary-blue focus:ring-2 focus:ring-primary-blue/30 focus:outline-none">
                 </label>
 
                 <label class="flex flex-col gap-1.5">
                   <span data-design-text-token="label-md" class="font-label text-label-md text-dark-blue">Message</span>
-                  <textarea rows="5" required placeholder="Write your questions, ideas, or feedback here..." class="w-full rounded-md border border-light-outline-variant bg-club-white px-4 py-2.5 font-body text-body-md text-ink-text placeholder:text-light-outline focus:border-primary-blue focus:ring-2 focus:ring-primary-blue/30 focus:outline-none"></textarea>
+<textarea name="message" rows="5" required placeholder="Write your questions, ideas, or feedback here..." class="w-full rounded-md border border-light-outline-variant bg-club-white px-4 py-2.5 font-body text-body-md text-ink-text placeholder:text-light-outline focus:border-primary-blue focus:ring-2 focus:ring-primary-blue/30 focus:outline-none"></textarea>
                 </label>
 
                 <div class="flex flex-wrap items-center gap-4 pt-1">
@@ -357,25 +357,74 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <script>
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    if (menuBtn && mobileMenu) {
-      menuBtn.addEventListener('click', () => {
-        const isHidden = mobileMenu.classList.contains('hidden');
-        mobileMenu.classList.toggle('hidden');
-        menuBtn.setAttribute('aria-expanded', String(isHidden));
-      });
-    }
+    // const menuBtn = document.getElementById('mobile-menu-btn');
+    // const mobileMenu = document.getElementById('mobile-menu');
+    // if (menuBtn && mobileMenu) {
+    //   menuBtn.addEventListener('click', () => {
+    //     const isHidden = mobileMenu.classList.contains('hidden');
+    //     mobileMenu.classList.toggle('hidden');
+    //     menuBtn.setAttribute('aria-expanded', String(isHidden));
+    //   });
+    // }
 
-    const contactForm = document.getElementById('contact-form');
-    const formSuccess = document.getElementById('form-success');
-    if (contactForm && formSuccess) {
-      contactForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        formSuccess.classList.remove('hidden');
-        contactForm.reset();
+    // const contactForm = document.getElementById('contact-form');
+    // const formSuccess = document.getElementById('form-success');
+    // if (contactForm && formSuccess) {
+    //   contactForm.addEventListener('submit', (e) => {
+    //     e.preventDefault();
+    //     formSuccess.classList.remove('hidden');
+    //     contactForm.reset();
+    //   });
+    // }
+
+const contactForm = document.getElementById('contact-form');
+const formSuccess = document.getElementById('form-success');
+
+if (contactForm && formSuccess) {
+  contactForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const submitButton = contactForm.querySelector('button[type="submit"]');
+
+    try {
+      submitButton.disabled = true;
+      formSuccess.classList.add('hidden');
+
+      const formData = new FormData(contactForm);
+
+      const response = await fetch('http://localhost:3000/api/contact', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          full_name: formData.get('full_name'),
+          email: formData.get('email'),
+          subject: formData.get('subject'),
+          message: formData.get('message')
+        })
       });
+
+      const result = await response.json();
+
+      if (!response.ok) {
+        throw new Error(result.message || 'Failed to send message.');
+      }
+
+      formSuccess.textContent = result.message;
+      formSuccess.classList.remove('hidden');
+      contactForm.reset();
+
+    } catch (error) {
+      formSuccess.textContent = error.message;
+      formSuccess.classList.remove('hidden');
+
+    } finally {
+      submitButton.disabled = false;
     }
+  });
+}
+
   </script>
 
 
