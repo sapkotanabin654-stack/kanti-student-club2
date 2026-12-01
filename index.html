@@ -326,14 +326,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
               <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-blue">Club Videos</h2>
-              <p class="font-body text-body-md text-light-on-surface-variant mt-1 text-pretty">Watch highlights from our student activities, celebrations, and campus moments.</p>
+              <!-- <p class="font-body text-body-md text-light-on-surface-variant mt-1 text-pretty">Watch highlights from our student activities, celebrations, and campus moments.</p> -->
             </div>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
             <article class="bg-light-blue rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full">
               <div>
-                <video controls preload="metadata" poster="../../images/event_tech_expo.jpg" class="w-full h-48 object-cover bg-dark-blue">
+                <video autoplay loop muted playsinline preload="metadata"
+       poster="../../images/event_tech_expo.jpg"
+       class="w-full h-48 object-cover bg-dark-blue">
+
+    
                   <source src="kanti_student_club_intro_7_seconds_h264.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
