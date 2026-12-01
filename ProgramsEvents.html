@@ -1,0 +1,689 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs &amp; Events — Kanti Student Club</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-blue': '#EAF6FF',
+        'primary-blue': '#4DA6E8',
+        'dark-blue': '#174A78',
+        'club-white': '#FFFFFF',
+        'ink-text': '#263746',
+        'success': '#1B6B46',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F3E5',
+        'on-success-container': '#0E3F28',
+        'warning': '#805600',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDB',
+        'on-warning-container': '#442B00',
+        'light-primary': '#174A78',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4DA6E8',
+        'light-on-primary-container': '#00395A',
+        'light-secondary': '#44617B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EAF6FF',
+        'light-on-secondary-container': '#174A78',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#263746',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF6FF',
+        'light-surface-container': '#DCEEFB',
+        'light-surface-container-high': '#CCE5FF',
+        'light-on-surface': '#263746',
+        'light-surface-variant': '#EAF1FC',
+        'light-on-surface-variant': '#404850',
+        'light-outline': '#707881',
+        'light-outline-variant': '#CBD8E6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-club-white text-ink-text font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-50 bg-club-white border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <a href="index.html" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-md">
+            <div class="w-10 h-10 rounded-md bg-light-blue border border-light-outline-variant flex items-center justify-center text-dark-blue shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <img src="logo.webp" alt="logo">
+              </svg>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-blue leading-none">Kanti Student Club</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Learn • Lead • Grow</span>
+            </div>
+          </a>
+
+          <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-1">
+            <a href="index.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">Home</a>
+            <a href="AboutUs.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">About Us</a>
+            <a href="ProgramsEvents.html" aria-current="page" class="px-4 py-2 rounded-full bg-light-blue text-dark-blue font-label text-label-md transition-colors duration-state-change">Programs &amp; Events</a>
+            <a href="BoardMembers.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">Board Members / Teachers</a>
+            <a href="Notices.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">Notices</a>
+            <a href="ContactUs.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">Contact Us</a>
+          </nav>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-blue text-dark-blue hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+
+        <nav id="mobile-menu" aria-label="Mobile Navigation" class="hidden lg:hidden pb-4 pt-2 border-t border-light-outline-variant flex flex-col gap-1">
+          <a href="index.html" class="px-4 py-2.5 rounded-md text-ink-text hover:bg-light-blue font-label text-label-md">Home</a>
+          <a href="AboutUs.html" class="px-4 py-2.5 rounded-md text-ink-text hover:bg-light-blue font-label text-label-md">About Us</a>
+          <a href="ProgramsEvents.html" aria-current="page" class="px-4 py-2.5 rounded-md bg-light-blue text-dark-blue font-label text-label-md">Programs &amp; Events</a>
+          <a href="BoardMembers.html" class="px-4 py-2.5 rounded-md text-ink-text hover:bg-light-blue font-label text-label-md">Board Members / Teachers</a>
+          <a href="Notices.html" class="px-4 py-2.5 rounded-md text-ink-text hover:bg-light-blue font-label text-label-md">Notices</a>
+          <a href="ContactUs.html" class="px-4 py-2.5 rounded-md text-ink-text hover:bg-light-blue font-label text-label-md">Contact Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Page Header & Featured Upcoming Event -->
+      <section class="bg-light-blue py-12 md:py-16 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl mb-8">
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-blue">Programs &amp; Events</h1>
+            <p class="font-body text-body-lg text-ink-text mt-2 text-pretty">Find out about upcoming workshops, competitions, community programs and photos, videos of our past club activities.</p>
+          </div>
+
+          <!-- Featured Event -->
+          <article class="bg-club-white rounded-xl border border-light-outline-variant shadow-md overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <div class="lg:col-span-6">
+              <img src="teachersday.png" alt="Kanti Student Club Teacher&#39;s Day appreciation event" class="w-full h-64 lg:h-full object-cover">
+            </div>
+            <div class="lg:col-span-6 p-6 md:p-8 flex flex-col justify-between gap-5">
+              <div class="flex flex-col gap-3">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-3 py-1 font-label text-label-md">Featured Event</span>
+                </div>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-md text-dark-blue">A Token of Appreciation on Teacher&#39;s Day</h2>
+                <p class="font-body text-body-md text-ink-text text-pretty">
+                  On the occasion of Teachers&#39; Day, Kanti Student Club gifted pens and markers to our respected teachers as a small token of love, gratitude, and appreciation for their dedication and guidance.
+                </p>
+                <p class="font-body text-body-md text-ink-text text-pretty">
+                  Teachers play an invaluable role in shaping our future, and this small gesture is our way of expressing heartfelt gratitude for their endless support, knowledge, and inspiration. Happy Teachers&#39; Day to all our respected teachers!
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-dark-blue">With love and respect, Kanti Student Club</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Search & Filter Bar + Event Grid -->
+      <section class="bg-club-white py-12 md:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Search and Filtering Controls -->
+          <div class="bg-light-blue rounded-xl border border-light-outline-variant p-4 md:p-6 mb-10 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div class="relative flex-1 max-w-md">
+              <span aria-hidden="true" class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-light-outline text-title-md">search</span>
+              <input id="event-search" type="search" aria-label="Search events by title or location" placeholder="Search events by title, topic, or location..." class="w-full rounded-full border border-light-outline-variant bg-club-white pl-10 pr-4 py-2.5 font-body text-body-md text-ink-text placeholder:text-light-outline focus:border-primary-blue focus:ring-2 focus:ring-primary-blue/30 focus:outline-none">
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter events by status">
+              <button type="button" data-filter="all" class="filter-btn px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors">All Events</button>
+              <button type="button" data-filter="upcoming" class="filter-btn px-4 py-2 rounded-full bg-club-white text-dark-blue border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md transition-colors">Upcoming</button>
+              <!-- <button type="button" data-filter="open" class="filter-btn px-4 py-2 rounded-full bg-club-white text-dark-blue border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md transition-colors">Registration Open</button>
+              <button type="button" data-filter="completed" class="filter-btn px-4 py-2 rounded-full bg-club-white text-dark-blue border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md transition-colors">Past / Completed</button> -->
+            </div>
+          </div>
+
+          <!-- Upcoming Events Grid -->
+          <div class="mb-14">
+            <h2 class="font-headline text-headline-md text-dark-blue mb-6"> Featured Events</h2>
+            <div id="events-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+              <!-- Event 1 -->
+              <article class="event-card bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover hover:-translate-y-0.5 hover:shadow-md" data-status="completed" data-search="standing together for bhote koshi solidarity flood">
+                <div>
+                  <img src="bhotekhoshi.jpg" alt="Standing Together for Bhote Koshi" class="w-full h-48 object-cover">
+                  <div class="p-6 flex flex-col gap-3">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <span class="inline-flex items-center rounded-full bg-light-surface-variant text-light-on-surface-variant px-3 py-0.5 font-label text-label-md">Completed</span>
+                    </div>
+                    <h3 class="font-title text-title-lg text-dark-blue">Standing Together for Bhote Koshi</h3>
+                    <p class="font-body text-body-md text-ink-text text-pretty">The Kanti Student Club observed a one-minute silence to honour those who lost their lives in the devastating Bhote Koshi flood. We stand together in solidarity with the affected families and communities, expressing our heartfelt support, condolences, and prayers during this difficult time.</p>
+                  </div>
+                </div>
+                <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between">
+                  <span class="font-label text-label-md text-light-on-surface-variant">Solidarity &amp; Tribute</span>
+                </footer>
+              </article>
+
+              <!-- Event 2 -->
+              <!-- <article class="event-card bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover hover:-translate-y-0.5 hover:shadow-md" data-status="upcoming open" data-search="winter book warmth community drive campus courtyard volunteer">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTFAaJrqASqv6xybxUZphR-NRNCBZyum9Ocj5A5l1bLcepYgr4SMw-m5giqoT8p952YZRf1aeSsrPIfqvKk3oAxYveGAbKHySnZtb_51Gx_nbW9LZAPHzTwF7J3KSKUvfnfZ6qsUdRpSRCmPfyAY0-uC1JXAl_TQF7yvkNErlvdDpVqe6nYAV54ZgmkZDI0L9QGoJOtMbe387TYgbEb84hvBv_PvpLSdidEA4RtltoK-KF__WwcBC8aSXvgxyxIQ" alt="Winter Book &amp; Warmth Community Drive" class="w-full h-48 object-cover">
+                  <div class="p-6 flex flex-col gap-3">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-3 py-0.5 font-label text-label-md">Upcoming</span>
+                      <span class="inline-flex items-center rounded-full bg-success-container text-on-success-container px-3 py-0.5 font-label text-label-md">Registration Open</span>
+                    </div>
+                    <h3 class="font-title text-title-lg text-dark-blue">Winter Book &amp; Warmth Community Drive</h3>
+                    <div class="flex flex-col gap-1 font-body text-body-sm text-light-on-surface-variant">
+                      <span class="flex items-center gap-1.5 tabular-nums"><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">calendar_month</span>Dec 19, 2026 • 9:00 AM – 1:00 PM</span>
+                      <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">location_on</span>Campus Courtyard</span>
+                    </div>
+                    <p class="font-body text-body-md text-ink-text text-pretty">Join student volunteers to sort donated textbooks and winter kits for partner community schools.</p>
+                  </div>
+                </div>
+                <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between">
+                  <span class="font-label text-label-md text-success">Open for Volunteers</span>
+                  <a href="ContactUs.html" class="font-label text-label-md text-light-primary hover:text-primary-blue">Volunteer →</a>
+                </footer>
+              </article> -->
+
+              <!-- Event 3 -->
+              <!-- <article class="event-card bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover hover:-translate-y-0.5 hover:shadow-md" data-status="upcoming" data-search="youth leadership public speaking summit seminar hall b">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCq54spdiQ7p9Od_ws6imIrZAgtIIAlRKupI_uBnF3BKh1WjMILOQPGXewZL_VHH7UlQEutxsMftceN7j-H5BeckSQNbbZQ0Z-Un6PYB0xNqKiF-L32o1uh-PvRxpHR7X69CVlqLk1d4mMIzmiOwGKj-qm_4zjRGRiX6WPKykq41C5HHZefuQEgv3kO70H12HhUyce3hecuLz_c0mZhdKG8tT_axOQ9Nn2iwSeOJgJLAYP7xqvsYFtsbuPVa8W1_E9B" alt="Youth Leadership &amp; Public Speaking Summit" class="w-full h-48 object-cover">
+                  <div class="p-6 flex flex-col gap-3">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-3 py-0.5 font-label text-label-md">Upcoming</span>
+                      <span class="inline-flex items-center rounded-full bg-warning-container text-on-warning-container px-3 py-0.5 font-label text-label-md">Opens Dec 22</span>
+                    </div>
+                    <h3 class="font-title text-title-lg text-dark-blue">Youth Leadership &amp; Speaking Summit</h3>
+                    <div class="flex flex-col gap-1 font-body text-body-sm text-light-on-surface-variant">
+                      <span class="flex items-center gap-1.5 tabular-nums"><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">calendar_month</span>Jan 09, 2027 • 11:00 AM – 3:00 PM</span>
+                      <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">location_on</span>Seminar Hall B</span>
+                    </div>
+                    <p class="font-body text-body-md text-ink-text text-pretty">Interactive workshops on public speaking, club governance, and collaborative problem-solving.</p>
+                  </div>
+                </div>
+                <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between">
+                  <span class="font-label text-label-md text-light-on-surface-variant">Registration Soon</span>
+                  <a href="Notices.html" class="font-label text-label-md text-light-primary hover:text-primary-blue">Updates →</a>
+                </footer>
+              </article> -->
+
+              <!-- Event 4 (Past) -->
+              <!-- <article class="event-card bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover hover:-translate-y-0.5 hover:shadow-md" data-status="completed" data-search="autumn cultural music fest open amphitheater">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBt1m0cuIhevP9CYffJ-DRhg_1JnivKVGwT7R-O8RQquPhuKMbLk5Yx55HH4EPiQEaN8R9Bmg_7c10q4_vtA6HfvNHs7rBYJIRcdvUocAAbnrW3rKqNopGwKnJ1XzimDWLBZ6q_4aJZk46ZEKsXqG7l-5-LgfWd4LKXBHYafqBTcoxlOJi7Qwp7LikH5BYrei1hW4Np43PXetDoSiy7UU9pstIpvh7Kd8Afb3Kz1uHd0qhjqz5jUFPBnvdC1w0" alt="Autumn Cultural &amp; Music Fest 2026" class="w-full h-48 object-cover">
+                  <div class="p-6 flex flex-col gap-3">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <span class="inline-flex items-center rounded-full bg-light-surface-variant text-light-on-surface-variant px-3 py-0.5 font-label text-label-md">Completed</span>
+                    </div>
+                    <h3 class="font-title text-title-lg text-dark-blue">Autumn Cultural &amp; Music Fest 2026</h3>
+                    <div class="flex flex-col gap-1 font-body text-body-sm text-light-on-surface-variant">
+                      <span class="flex items-center gap-1.5 tabular-nums"><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">calendar_month</span>Oct 18, 2026 • 2:00 PM – 6:00 PM</span>
+                      <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">location_on</span>Open Amphitheater</span>
+                    </div>
+                    <p class="font-body text-body-md text-ink-text text-pretty">An afternoon of student bands, traditional dance, art booths, and food stalls enjoyed by 400+ attendees.</p>
+                  </div>
+                </div>
+                <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between">
+                  <span class="font-label text-label-md text-light-on-surface-variant">Registration Closed</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant">400+ Attended</span>
+                </footer>
+              </article> -->
+
+              <!-- Event 5 (Past) -->
+              <!-- <article class="event-card bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover hover:-translate-y-0.5 hover:shadow-md" data-status="completed" data-search="freshers welcome club orientation main auditorium">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAaox48E04uMs5TRJTwAeg6PLLAggNTaWbldSVnORTQQ2JTJiwnSX4-ywDtot1CngdVjzlpnEH-o1N4UExpOIGdpytG3LhVzBCAyRbEtEMA3ynlCBt7HEgR8GdqF_ShIdEkS8PD_0yZuCATDiY887UGDrY58msyQi2y7YxjwZ-frL88z-35Z7vnyE_-0sSiDY_BpxV5SnbHib7hoNWt2xD11friEAOp977tJRBS5J0zHoBphMGFBhU" alt="Freshers Welcome &amp; Club Orientation" class="w-full h-48 object-cover">
+                  <div class="p-6 flex flex-col gap-3">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <span class="inline-flex items-center rounded-full bg-light-surface-variant text-light-on-surface-variant px-3 py-0.5 font-label text-label-md">Completed</span>
+                    </div>
+                    <h3 class="font-title text-title-lg text-dark-blue">Freshers&#39; Welcome &amp; Club Orientation</h3>
+                    <div class="flex flex-col gap-1 font-body text-body-sm text-light-on-surface-variant">
+                      <span class="flex items-center gap-1.5 tabular-nums"><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">calendar_month</span>Sep 05, 2026 • 10:30 AM – 1:30 PM</span>
+                      <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">location_on</span>Main Auditorium</span>
+                    </div>
+                    <p class="font-body text-body-md text-ink-text text-pretty">Welcomed incoming first-year students with icebreakers, wing introductions, and campus tours.</p>
+                  </div>
+                </div>
+                <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between">
+                  <span class="font-label text-label-md text-light-on-surface-variant">Registration Closed</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant">180+ New Members</span>
+                </footer>
+              </article> -->
+            </div>
+
+            <p id="no-events-msg" class="hidden text-center py-12 font-body text-body-lg text-light-on-surface-variant">
+              No events match your current search or filter. Try clearing your filter to see all club programs.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Glimpses of Events (Video Highlights & Upload) -->
+      <section class="bg-light-blue py-14 md:py-20 border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+            <div>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-blue">Glimpses of Events</h2>
+              <!-- <p class="font-body text-body-md text-light-on-surface-variant mt-1 text-pretty">Watch video moments from our campus programs or upload an event video clip to preview it here.</p> -->
+            </div>
+            <!-- <label for="event-video-upload" class="inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-3 font-label text-label-lg shadow-sm hover:bg-dark-blue cursor-pointer transition-colors shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">upload</span>
+              <span>Upload Event Video</span>
+              <input id="event-video-upload" type="file" accept="video/*" class="hidden">
+            </label> -->
+          </div>
+
+          <div id="glimpses-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <video controls preload="metadata" poster="../../images/event_tech_expo.jpg" class="w-full h-48 object-cover bg-dark-blue">
+                  <source src="kanti_student_club_intro_10s.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                </video>
+                <div class="p-6 flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-light-blue border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">
+                      <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">play_circle</span>
+                      <span>Event Glimpse</span>
+                    </span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">1:45</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-dark-blue mt-1">Teachers&#39; Day Appreciation</h3>
+                  <p class="font-body text-body-md text-ink-text text-pretty">Highlights from our student-led gratitude program honoring Kanti Secondary School teachers.</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- <article class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <video controls preload="metadata" poster="../../images/event_cultural_fest.jpg" class="w-full h-48 object-cover bg-dark-blue">
+                  <source src="glimpse_cultural_fest.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                </video>
+                <div class="p-6 flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-light-blue border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">
+                      <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">play_circle</span>
+                      <span>Event Glimpse</span>
+                    </span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">1:30</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-dark-blue mt-1">Autumn Cultural &amp; Music Fest</h3>
+                  <p class="font-body text-body-md text-ink-text text-pretty">Student performances, music, and stage highlights from the Open Amphitheater.</p>
+                </div>
+              </div>
+            </article> -->
+
+            <!-- <article class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <video controls preload="metadata" poster="../../images/event_community_drive.jpg" class="w-full h-48 object-cover bg-dark-blue">
+                  <source src="glimpse_community_drive.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                </video>
+                <div class="p-6 flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-light-blue border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">
+                      <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">play_circle</span>
+                      <span>Event Glimpse</span>
+                    </span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">1:50</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-dark-blue mt-1">Campus Outreach &amp; Solidarity</h3>
+                  <p class="font-body text-body-md text-ink-text text-pretty">Students coming together for community drives, teamwork, and campus service.</p>
+                </div>
+              </div>
+            </article> -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-dark-blue text-club-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="flex flex-col gap-4">
+            <a href="index.html" class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-md bg-club-white flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <img src="logo.webp" alt="logo">
+                </svg>
+              </div>
+              <span class="font-headline text-headline-sm text-club-white">Kanti Student Club</span>
+            </a>
+            <p class="font-body text-body-sm text-light-blue text-pretty">
+              Stay connected, share your ideas, participate in activities, and let&#39;s grow together through teamwork, creativity, and leadership.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="font-title text-title-md text-club-white mb-4">Quick Links</h3>
+            <ul class="flex flex-col gap-2.5 font-body text-body-sm text-light-blue">
+              <li><a href="index.html" class="hover:text-primary-blue transition-colors">Home</a></li>
+              <li><a href="AboutUs.html" class="hover:text-primary-blue transition-colors">About Us</a></li>
+              <li><a href="ProgramsEvents.html" class="hover:text-primary-blue transition-colors">Programs &amp; Events</a></li>
+              <li><a href="BoardMembers.html" class="hover:text-primary-blue transition-colors">Board Members / Teachers</a></li>
+              <li><a href="Notices.html" class="hover:text-primary-blue transition-colors">Notices</a></li>
+              <li><a href="ContactUs.html" class="hover:text-primary-blue transition-colors">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-title text-title-md text-club-white mb-4">Contact Information</h3>
+            <ul class="flex flex-col gap-3 font-body text-body-sm text-light-blue">
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">location_on</span>
+                <span>Kanti Secondary School, Butwal-04, Rupandehi</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">mail</span>
+                <a href="mailto:kantistudentclub0503@gmail.com" class="hover:text-primary-blue transition-colors">kantistudentclub0503@gmail.com</a>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <!-- <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">schedule</span>
+                <span>Sun – Fri, 10:00 AM – 4:00 PM</span> -->
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-title text-title-md text-club-white mb-4">Connect With Us</h3>
+            <div class="flex flex-col gap-2.5">
+              <a href="https://www.facebook.com/profile.php?id=100078182717551" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-md bg-light-surface-container-low/10 border border-primary-blue/40 text-club-white hover:bg-primary-blue hover:text-dark-blue font-label text-label-md transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>
+                <span>Facebook</span>
+              </a>
+              <a href="mailto:kantistudentclub@gmail.com" class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-md bg-light-surface-container-low/10 border border-primary-blue/40 text-club-white hover:bg-primary-blue hover:text-dark-blue font-label text-label-md transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+                <span>Gmail</span>
+              </a>
+              <a href="https://instagram.com/kantistudentclub" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-md bg-light-surface-container-low/10 border border-primary-blue/40 text-club-white hover:bg-primary-blue hover:text-dark-blue font-label text-label-md transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+                <span>Instagram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-primary-blue/30 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-body-sm text-light-blue">
+          <p>© 2026 Kanti Student Club. All rights reserved.</p>
+          <p>Together we learn, lead, grow, and make a difference.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Photo-Only Lightbox (isolated photo zoom) -->
+  <div id="photo-lightbox" class="hidden fixed inset-0 z-50 bg-dark-blue/90 flex items-center justify-center p-4 overflow-hidden touch-none" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <div class="fixed top-4 right-4 z-50 flex items-center gap-2">
+      <button id="lightbox-zoom-out" type="button" aria-label="Zoom out photo" class="w-10 h-10 rounded-full bg-club-white text-dark-blue shadow-md flex items-center justify-center hover:bg-light-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">zoom_out</span>
+      </button>
+      <button id="lightbox-zoom-reset" type="button" aria-label="Reset photo zoom" class="px-3 h-10 rounded-full bg-club-white text-dark-blue shadow-md font-label text-label-md hover:bg-light-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors tabular-nums">100%</button>
+      <button id="lightbox-zoom-in" type="button" aria-label="Zoom in photo" class="w-10 h-10 rounded-full bg-club-white text-dark-blue shadow-md flex items-center justify-center hover:bg-light-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">zoom_in</span>
+      </button>
+      <button id="lightbox-close" type="button" aria-label="Close photo" class="w-10 h-10 rounded-full bg-club-white text-dark-blue shadow-md flex items-center justify-center hover:bg-light-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <div class="w-full h-full flex items-center justify-center overflow-hidden">
+      <img id="lightbox-img" src alt class="max-w-full max-h-[870px] object-contain rounded-lg shadow-xl transition-transform duration-state-change origin-center select-none" data-stitch-vh="max-h-[870px]===max-h-[85vh]">
+    </div>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+    }
+
+    const searchInput = document.getElementById('event-search');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const eventCards = document.querySelectorAll('.event-card');
+    const noEventsMsg = document.getElementById('no-events-msg');
+    let activeFilter = 'all';
+
+    function applyEventFilters() {
+      const query = (searchInput.value || '').trim().toLowerCase();
+      let visibleCount = 0;
+
+      eventCards.forEach((card) => {
+        const statuses = card.getAttribute('data-status') || '';
+        const text = (card.getAttribute('data-search') || '') + ' ' + card.textContent.toLowerCase();
+        const matchesFilter = activeFilter === 'all' || statuses.includes(activeFilter);
+        const matchesQuery = !query || text.includes(query);
+
+        if (matchesFilter && matchesQuery) {
+          card.classList.remove('hidden');
+          visibleCount += 1;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      if (noEventsMsg) {
+        noEventsMsg.classList.toggle('hidden', visibleCount > 0);
+      }
+    }
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.getAttribute('data-filter') || 'all';
+        filterButtons.forEach((b) => {
+          b.classList.remove('bg-light-primary', 'text-light-on-primary');
+          b.classList.add('bg-club-white', 'text-dark-blue', 'border', 'border-light-outline-variant');
+        });
+        btn.classList.add('bg-light-primary', 'text-light-on-primary');
+        btn.classList.remove('bg-club-white', 'text-dark-blue', 'border', 'border-light-outline-variant');
+        applyEventFilters();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', applyEventFilters);
+    }
+
+    const videoUploadInput = document.getElementById('event-video-upload');
+    const glimpsesGrid = document.getElementById('glimpses-grid');
+    if (videoUploadInput && glimpsesGrid) {
+      videoUploadInput.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const videoUrl = URL.createObjectURL(file);
+        const cleanTitle = file.name.replace(/\.[^/.]+$/, '').replace(/[-_]+/g, ' ');
+        const card = document.createElement('article');
+        card.className = 'bg-club-white rounded-lg border border-primary-blue shadow-sm overflow-hidden flex flex-col justify-between h-full';
+        card.innerHTML = `
+          <div>
+            <video controls class="w-full h-48 object-cover bg-dark-blue" src="${videoUrl}"></video>
+            <div class="p-6 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1 rounded-full bg-success-container text-on-success-container px-3 py-0.5 font-label text-label-md">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+                  <span>Uploaded Video</span>
+                </span>
+              </div>
+              <h3 class="font-title text-title-lg text-dark-blue mt-1">${cleanTitle}</h3>
+              <p class="font-body text-body-md text-ink-text text-pretty">Uploaded event glimpse ready for playback.</p>
+            </div>
+          </div>
+        `;
+        glimpsesGrid.prepend(card);
+        videoUploadInput.value = '';
+      });
+    }
+
+    const lightbox = document.getElementById('photo-lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxClose = document.getElementById('lightbox-close');
+    const zoomInBtn = document.getElementById('lightbox-zoom-in');
+    const zoomOutBtn = document.getElementById('lightbox-zoom-out');
+    const zoomResetBtn = document.getElementById('lightbox-zoom-reset');
+    let photoScale = 1;
+
+    const applyPhotoScale = () => {
+      if (!lightboxImg) return;
+      lightboxImg.style.transform = `scale(${photoScale})`;
+      if (zoomResetBtn) {
+        zoomResetBtn.textContent = `${Math.round(photoScale * 100)}%`;
+      }
+    };
+
+    if (lightbox && lightboxImg) {
+      document.querySelectorAll('main img').forEach((img) => {
+        img.classList.add('cursor-pointer');
+        img.addEventListener('click', (e) => {
+          e.stopPropagation();
+          photoScale = 1;
+          applyPhotoScale();
+          lightboxImg.src = img.src;
+          lightboxImg.alt = img.alt || '';
+          lightbox.classList.remove('hidden');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+
+      const closeLightbox = () => {
+        lightbox.classList.add('hidden');
+        lightboxImg.src = '';
+        photoScale = 1;
+        applyPhotoScale();
+        document.body.style.overflow = '';
+      };
+
+      if (zoomInBtn) {
+        zoomInBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          photoScale = Math.min(3, +(photoScale + 0.25).toFixed(2));
+          applyPhotoScale();
+        });
+      }
+      if (zoomOutBtn) {
+        zoomOutBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          photoScale = Math.max(1, +(photoScale - 0.25).toFixed(2));
+          applyPhotoScale();
+        });
+      }
+      if (zoomResetBtn) {
+        zoomResetBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          photoScale = 1;
+          applyPhotoScale();
+        });
+      }
+
+      lightboxImg.addEventListener('dblclick', (e) => {
+        e.stopPropagation();
+        photoScale = photoScale === 1 ? 2 : 1;
+        applyPhotoScale();
+      });
+
+      lightbox.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        const delta = e.deltaY < 0 ? 0.2 : -0.2;
+        photoScale = Math.min(3, Math.max(1, +(photoScale + delta).toFixed(2)));
+        applyPhotoScale();
+      }, { passive: false });
+
+      lightbox.addEventListener('touchmove', (e) => {
+        if (e.touches && e.touches.length > 1) {
+          e.preventDefault();
+        }
+      }, { passive: false });
+
+      if (lightboxClose) {
+        lightboxClose.addEventListener('click', closeLightbox);
+      }
+      lightbox.addEventListener('click', (e) => {
+        if (e.target !== lightboxImg) {
+          closeLightbox();
+        }
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) {
+          closeLightbox();
+        }
+      });
+    }
+  </script>
+
+
+</body></html>
