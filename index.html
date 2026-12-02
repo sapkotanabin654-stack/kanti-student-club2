@@ -665,7 +665,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <!-- Highlight Upcoming Event Popup Box -->
-  <div id="welcome-event-modal" class="fixed inset-0 z-50 bg-dark-blue/60 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="welcome-event-title">
+  <div id="welcome-event-modal" class="hidden fixed inset-0 z-50 bg-dark-blue/60 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="welcome-event-title">
     <div class="w-full max-w-sm bg-club-white rounded-xl border border-primary-blue/40 shadow-xl overflow-hidden">
       <div class="px-5 py-3.5 bg-light-blue border-b border-light-outline-variant flex items-center justify-between gap-3">
         <div class="flex items-center gap-2 min-w-0">
@@ -701,8 +701,23 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     const welcomeModal = document.getElementById('welcome-event-modal');
     const welcomeCloseBtn = document.getElementById('welcome-event-close');
     if (welcomeModal) {
+      let alreadySeen = false;
+      try {
+        alreadySeen = sessionStorage.getItem('kanti_welcome_seen') === '1';
+      } catch (e) {}
+
+      if (!alreadySeen) {
+        welcomeModal.classList.remove('hidden');
+        try {
+          sessionStorage.setItem('kanti_welcome_seen', '1');
+        } catch (e) {}
+      }
+
       const closeWelcomeModal = () => {
         welcomeModal.classList.add('hidden');
+        try {
+          sessionStorage.setItem('kanti_welcome_seen', '1');
+        } catch (e) {}
       };
       if (welcomeCloseBtn) {
         welcomeCloseBtn.addEventListener('click', closeWelcomeModal);
