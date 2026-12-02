@@ -664,7 +664,61 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </div>
   </div>
 
+  <!-- Highlight Upcoming Event Popup Box -->
+  <div id="welcome-event-modal" class="fixed inset-0 z-50 bg-dark-blue/60 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="welcome-event-title">
+    <div class="w-full max-w-sm bg-club-white rounded-xl border border-primary-blue/40 shadow-xl overflow-hidden">
+      <div class="px-5 py-3.5 bg-light-blue border-b border-light-outline-variant flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2 min-w-0">
+          <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">campaign</span>
+          <span class="font-label text-label-md text-dark-blue truncate">Upcoming Event Highlight</span>
+        </div>
+        <button id="welcome-event-close" type="button" aria-label="Close highlight box" class="w-8 h-8 rounded-full bg-club-white border border-light-outline-variant text-dark-blue hover:bg-light-surface-container flex items-center justify-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="p-5 flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 12, 2026</span>
+        </div>
+        <h2 id="welcome-event-title" class="font-headline text-headline-sm text-dark-blue leading-snug text-balance">Youth&#39;s Innovation for Policy Building</h2>
+        <p class="font-body text-body-sm text-ink-text leading-relaxed text-pretty">
+          Join us at the Main Auditorium (10:00 AM) for student innovation booths, live coding demos, and project showcases.
+        </p>
+
+        <div class="pt-3 mt-1 border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <a href="Notices.html" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-label text-label-md hover:bg-dark-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors duration-state-change">
+            <span>View Notice</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script>
+    const welcomeModal = document.getElementById('welcome-event-modal');
+    const welcomeCloseBtn = document.getElementById('welcome-event-close');
+    if (welcomeModal) {
+      const closeWelcomeModal = () => {
+        welcomeModal.classList.add('hidden');
+      };
+      if (welcomeCloseBtn) {
+        welcomeCloseBtn.addEventListener('click', closeWelcomeModal);
+      }
+      welcomeModal.addEventListener('click', (e) => {
+        if (e.target === welcomeModal) {
+          closeWelcomeModal();
+        }
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !welcomeModal.classList.contains('hidden')) {
+          closeWelcomeModal();
+        }
+      });
+    }
+
     const menuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     const notificationWrapper = document.getElementById('notification-wrapper');
