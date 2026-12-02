@@ -685,11 +685,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
 
     if (notificationBtn && notificationPanel) {
+      try {
+        if (localStorage.getItem('kanti_notif_read') === '1' && notificationDot) {
+          notificationDot.classList.add('hidden');
+        }
+      } catch (e) {}
+
       notificationBtn.addEventListener('click', (e) => {
         e.stopPropagation();
         if (notificationDot) {
           notificationDot.classList.add('hidden');
         }
+        try {
+          localStorage.setItem('kanti_notif_read', '1');
+        } catch (e) {}
         const isHidden = notificationPanel.classList.contains('hidden');
         notificationPanel.classList.toggle('hidden');
         notificationBtn.setAttribute('aria-expanded', String(isHidden));

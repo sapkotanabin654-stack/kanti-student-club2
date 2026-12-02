@@ -123,8 +123,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <a href="index.html" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-md">
             <div class="w-10 h-10 rounded-md bg-light-blue border border-light-outline-variant flex items-center justify-center text-dark-blue shrink-0">
               <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <img src="logo.webp" alt="logo">
-              </svg>
+                </svg><img src="logo.webp" alt="logo">
+              
             </div>
             <div class="flex flex-col">
               <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-blue leading-none">Kanti Student Club</span>
@@ -141,9 +141,47 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <a href="ContactUs.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">Contact Us</a>
           </nav>
 
-          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-blue text-dark-blue hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue">
-            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
-          </button>
+          <div class="flex items-center gap-2 shrink-0">
+            <!-- Notification Bar Trigger & Dropdown -->
+            <div class="relative" id="notification-wrapper">
+              <button id="notification-btn" type="button" aria-label="Upcoming programs notifications" aria-expanded="false" aria-controls="notification-panel" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-blue text-dark-blue hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+                <span id="notification-dot" aria-label="Unread notifications" class="absolute top-1.5 right-1.5 w-2.5 h-2.5 rounded-full bg-light-error ring-2 ring-club-white"></span>
+              </button>
+
+              <div id="notification-panel" role="region" aria-label="Upcoming Programs Notifications" class="hidden fixed right-4 top-[5.25rem] w-[calc(100vw-2rem)] max-w-xs sm:absolute sm:right-0 sm:top-full sm:mt-2 sm:w-96 sm:max-w-none bg-club-white rounded-xl border border-primary-blue/40 shadow-xl z-50 overflow-hidden">
+                <div class="px-4 py-3 bg-light-blue border-b border-light-outline-variant flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2 min-w-0">
+                    <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">campaign</span>
+                    <h2 class="font-title text-title-md text-dark-blue truncate">Upcoming Programs</h2>
+                  </div>
+                  <span class="inline-flex items-center rounded-full bg-club-white border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm text-dark-blue shrink-0">1 Upcoming</span>
+                </div>
+
+                <div class="divide-y divide-light-outline-variant max-h-[614px] overflow-y-auto" data-stitch-vh="max-h-[614px]===max-h-[60vh]">
+                  <a href="Notices.html" class="block p-4 hover:bg-light-blue/60 transition-colors duration-state-change">
+                    <div class="flex items-center justify-between gap-2 mb-1.5">
+                      <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 12, 2026</span>
+                    </div>
+                    <h3 class="font-title text-title-md text-dark-blue leading-snug">Youth&#39;s innovation for policy building</h3>
+                    <p class="font-body text-body-sm text-ink-text mt-1 leading-relaxed text-pretty">Student innovation booths, live coding demos, and project showcases at Main Auditorium (10:00 AM).</p>
+                  </a>
+                </div>
+
+                <div class="px-4 py-3 bg-light-blue/50 border-t border-light-outline-variant flex items-center justify-between">
+                  <a href="Notices.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-dark-blue hover:text-primary-blue">
+                    <span>View All Notices</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-blue text-dark-blue hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+            </button>
+          </div>
         </div>
 
         <nav id="mobile-menu" aria-label="Mobile Navigation" class="hidden lg:hidden pb-4 pt-2 border-t border-light-outline-variant flex flex-col gap-1">
@@ -417,8 +455,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <a href="index.html" class="flex items-center gap-3">
               <div class="w-10 h-10 rounded-md bg-club-white flex items-center justify-center shrink-0">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <img src="logo.webp" alt="logo">
-                </svg>
+                  </svg><img src="logo.webp" alt="logo">
+                
               </div>
               <span class="font-headline text-headline-sm text-club-white">Kanti Student Club</span>
             </a>
@@ -506,11 +544,59 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <script>
     const menuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
+    const notificationWrapper = document.getElementById('notification-wrapper');
+    const notificationBtn = document.getElementById('notification-btn');
+    const notificationPanel = document.getElementById('notification-panel');
+    const notificationDot = document.getElementById('notification-dot');
+
     if (menuBtn && mobileMenu) {
       menuBtn.addEventListener('click', () => {
         const isHidden = mobileMenu.classList.contains('hidden');
         mobileMenu.classList.toggle('hidden');
         menuBtn.setAttribute('aria-expanded', String(isHidden));
+        if (isHidden && notificationPanel && notificationBtn && !notificationPanel.classList.contains('hidden')) {
+          notificationPanel.classList.add('hidden');
+          notificationBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    if (notificationBtn && notificationPanel) {
+      try {
+        if (localStorage.getItem('kanti_notif_read') === '1' && notificationDot) {
+          notificationDot.classList.add('hidden');
+        }
+      } catch (e) {}
+
+      notificationBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (notificationDot) {
+          notificationDot.classList.add('hidden');
+        }
+        try {
+          localStorage.setItem('kanti_notif_read', '1');
+        } catch (e) {}
+        const isHidden = notificationPanel.classList.contains('hidden');
+        notificationPanel.classList.toggle('hidden');
+        notificationBtn.setAttribute('aria-expanded', String(isHidden));
+        if (isHidden && mobileMenu && menuBtn && !mobileMenu.classList.contains('hidden')) {
+          mobileMenu.classList.add('hidden');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      document.addEventListener('click', (e) => {
+        if (notificationWrapper && !notificationWrapper.contains(e.target) && !notificationPanel.classList.contains('hidden')) {
+          notificationPanel.classList.add('hidden');
+          notificationBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !notificationPanel.classList.contains('hidden')) {
+          notificationPanel.classList.add('hidden');
+          notificationBtn.setAttribute('aria-expanded', 'false');
+        }
       });
     }
 
