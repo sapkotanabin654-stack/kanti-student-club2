@@ -123,8 +123,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <a href="index.html" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-md">
             <div class="w-10 h-10 rounded-md bg-light-blue border border-light-outline-variant flex items-center justify-center text-dark-blue shrink-0">
               <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <img src="logo.webp" alt="logo">
-              </svg>
+                </svg><img src="logo.webp" alt="logo">
+              
             </div>
             <div class="flex flex-col">
               <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-blue leading-none">Kanti Student Club</span>
@@ -187,6 +187,51 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
             </button>
           </article>
+        </div>
+      </section>
+
+      <!-- Embedded Notice / Registration Form Section -->
+      <section class="bg-club-white py-12 md:py-16 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+            <div class="max-w-2xl">
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-3 py-1 font-label text-label-md mb-3">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">assignment</span>
+                <span>Official Club Form</span>
+              </span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-blue">Submit Your Response</h2>
+              <p class="font-body text-body-md text-ink-text mt-1 text-pretty">
+                View and complete the form directly below, or open it in another page for a full-screen view.
+              </p>
+            </div>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdPcikhgagzjE3XHl0kHB8v3CGqIEsquMSCVL8xiiNaDxuPDg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg hover:bg-dark-blue transition-colors shrink-0 self-start md:self-auto">
+              <span>Open this form in another page</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+
+          <div class="bg-club-white rounded-xl border border-light-outline-variant shadow-sm overflow-hidden">
+            <div class="bg-light-blue px-5 py-3.5 border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-2 text-dark-blue">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+                <span class="font-title text-title-md">Kanti Student Club — Online Form</span>
+              </div>
+              <!-- <a href="https://docs.google.com/forms/d/e/1FAIpQLSdPcikhgagzjE3XHl0kHB8v3CGqIEsquMSCVL8xiiNaDxuPDg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-label text-label-md text-light-primary hover:text-primary-blue transition-colors">
+                <span>Open this form in another page</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a> -->
+            </div>
+            <div class="w-full bg-club-white">
+              <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdPcikhgagzjE3XHl0kHB8v3CGqIEsquMSCVL8xiiNaDxuPDg/viewform?embedded=true" title="Kanti Student Club Google Form" class="w-full h-[760px] border-0 bg-club-white" loading="lazy" marginheight="0" marginwidth="0">Loading…</iframe>
+            </div>
+            <div class="bg-light-surface-container-low px-5 py-3 border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-2 text-body-sm text-light-on-surface-variant">
+              <!-- <span>Can&#39;t see the form properly or prefer a larger view?</span> -->
+              <!-- <a href="https://docs.google.com/forms/d/e/1FAIpQLSdPcikhgagzjE3XHl0kHB8v3CGqIEsquMSCVL8xiiNaDxuPDg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-label text-label-md text-light-primary hover:underline"> -->
+                <!-- <span>Open this form in another page</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span> -->
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -306,8 +351,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <a href="index.html" class="flex items-center gap-3">
               <div class="w-10 h-10 rounded-md bg-club-white flex items-center justify-center shrink-0">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                 <img src="logo.webp" alt="logo">
-                </svg>
+                 </svg><img src="logo.webp" alt="logo">
+                
               </div>
               <span class="font-headline text-headline-sm text-club-white">Kanti Student Club</span>
             </a>
@@ -407,6 +452,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       }
     });
   </script>
+
 
 
 </body></html>
