@@ -115,7 +115,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
 </head>
 <body class="bg-club-white text-ink-text font-body antialiased">
-  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
     <!-- Shared Header -->
     <header class="sticky top-0 z-50 bg-club-white border-b border-light-outline-variant shadow-sm">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -123,8 +123,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <a href="index.html" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-md">
             <div class="w-10 h-10 rounded-md bg-light-blue border border-light-outline-variant flex items-center justify-center text-dark-blue shrink-0">
               <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <img src="logo.webp" alt="logo">
-              </svg>
+                </svg><img src="logo.webp" alt="logo">
+              
             </div>
             <div class="flex flex-col">
               <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-blue leading-none">Kanti Student Club</span>
@@ -141,9 +141,65 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <a href="ContactUs.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">Contact Us</a>
           </nav>
 
-          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-blue text-dark-blue hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue">
-            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
-          </button>
+          <div class="flex items-center gap-2 shrink-0">
+            <!-- Notification Bar Trigger & Dropdown -->
+            <div class="relative" id="notification-wrapper">
+              <button id="notification-btn" type="button" aria-label="Upcoming programs notifications" aria-expanded="false" aria-controls="notification-panel" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-blue text-dark-blue hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+                <span id="notification-dot" aria-label="Unread notifications" class="absolute top-1.5 right-1.5 w-2.5 h-2.5 rounded-full bg-light-error ring-2 ring-club-white"></span>
+              </button>
+
+              <div id="notification-panel" role="region" aria-label="Upcoming Programs Notifications" class="hidden absolute right-0 top-full mt-2 w-[calc(100vw-2rem)] sm:w-96 bg-club-white rounded-xl border border-light-outline-variant shadow-lg z-50 overflow-hidden">
+                <div class="px-4 py-3 bg-light-blue border-b border-light-outline-variant flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary-blue text-title-md" aria-hidden="true">campaign</span>
+                    <h2 class="font-title text-title-md text-dark-blue">Upcoming Programs</h2>
+                  </div>
+                  <span class="inline-flex items-center rounded-full bg-club-white border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm text-dark-blue">1 Upcoming</span>
+                </div>
+
+                <div class="divide-y divide-light-outline-variant">
+                  <a href="Notices.html" class="block p-4 hover:bg-light-blue/60 transition-colors duration-state-change">
+                    <div class="flex items-center justify-between gap-2 mb-1">
+                      <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 12, 2026</span>
+                    </div>
+                    <h3 class="font-title text-title-md text-dark-blue">Youth&#39;s innovation for policy building</h3>
+                    <p class="font-body text-body-sm text-ink-text mt-1 text-pretty">Student innovation booths, live coding demos, and project showcases at Main Auditorium (10:00 AM).</p>
+                  </a>
+
+                  <!-- <a href="Notices.html" class="block p-4 hover:bg-light-blue/60 transition-colors duration-state-change">
+                    <div class="flex items-center justify-between gap-2 mb-1">
+                      <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 19, 2026</span>
+                    </div>
+                    <h3 class="font-title text-title-md text-dark-blue">Winter Book Drive &amp; Cleanup</h3>
+                    <p class="font-body text-body-sm text-ink-text mt-1 text-pretty">Collect and sort donated textbooks and storybooks for community outreach at Campus Courtyard.</p>
+                  </a> -->
+
+                  <!-- <a href="Notices.html" class="block p-4 hover:bg-light-blue/60 transition-colors duration-state-change">
+                    <div class="flex items-center justify-between gap-2 mb-1">
+                      <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Jan 09, 2027</span>
+                    </div>
+                    <h3 class="font-title text-title-md text-dark-blue">Youth Leadership &amp; Speaking Summit</h3>
+                    <p class="font-body text-body-sm text-ink-text mt-1 text-pretty">Interactive panels and debate clinics led by alumni mentors and senior representatives in Seminar Hall B.</p>
+                  </a> -->
+                </div>
+
+                <div class="px-4 py-3 bg-light-blue/50 border-t border-light-outline-variant flex items-center justify-between">
+                  <a href="Notices.html" class="inline-flex items-center gap-1 font-label text-label-md text-dark-blue hover:text-primary-blue">
+                    <span>View All Notices</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-blue text-dark-blue hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+            </button>
+          </div>
         </div>
 
         <nav id="mobile-menu" aria-label="Mobile Navigation" class="hidden lg:hidden pb-4 pt-2 border-t border-light-outline-variant flex flex-col gap-1">
@@ -333,9 +389,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
             <article class="bg-light-blue rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full">
               <div>
-                <video autoplay loop muted playsinline preload="metadata"
-       poster="../../images/event_tech_expo.jpg"
-       class="w-full h-48 object-cover bg-dark-blue">
+                <video autoplay loop muted playsinline preload="metadata" poster="../../images/event_tech_expo.jpg" class="w-full h-48 object-cover bg-dark-blue">
 
     
                   <source src="kanti_student_club_intro_7_seconds_h264.mp4" type="video/mp4">
@@ -346,7 +400,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                     <!-- <span class="inline-flex items-center gap-1 rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md"> -->
                       <!-- <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">play_circle</span>
                       <span>Event Highlight</span> -->
-                    </span>
+                    
                     <!-- <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">0.07</span> -->
                   </div>
                   <h3 class="font-title text-title-lg text-dark-blue mt-1">Kanti Student Club</h3>
@@ -366,7 +420,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                     <!-- <span class="inline-flex items-center gap-1 rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md"> -->
                       <!-- <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">play_circle</span>
                       <span>Campus Activity</span> -->
-                    </span>
+                    
                     <!-- <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">1:20</span> -->
                   </div>
                   <h3 class="font-title text-title-lg text-dark-blue mt-1">Student Teamwork &amp; Outreach</h3>
@@ -495,7 +549,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </article>
 
             <article class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm p-6 flex flex-col items-center text-center gap-4 h-full">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgkcDCAxi8YyolV0qeZJphIr3xi5MNewfvk8GhHGwaVfuYxs_5jcSuVUuzKm9caw47N6IDCLMiXw2--sKh_wAA7vhiIF4PUVy6jj8LJehxx0sjROVUF-4i14U2WOWbAlk450sIVBYrRD3GhbiRnwaL2E0Qwsff9wxi6E75Ih45HcjRx0SCtkbl76iB_VJvsT9DpSyDWxYEdIiu7Dp9nbGJo0EcUL5pIpuZdLyupBoCeCp9SBtA_v5X7Q" alt="Portrait of Prakriti Gurung, Secretary" class="w-24 h-24 rounded-full object-cover border-2 border-light-outline-variant">
+              <img src="samir.jpg" alt="Portrait of Prakriti Gurung, Secretary" class="w-24 h-24 rounded-full object-cover border-2 border-light-outline-variant">
               <div class="flex flex-col gap-1">
                 <span class="inline-flex self-center rounded-full bg-light-blue text-dark-blue px-3 py-0.5 font-label text-label-md">Vice President</span>
                 <h3 class="font-title text-title-lg text-dark-blue mt-1">Shreedhar Rijal</h3>
@@ -524,8 +578,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <a href="index.html" class="flex items-center gap-3">
               <div class="w-10 h-10 rounded-md bg-club-white flex items-center justify-center shrink-0">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <img src="logo.webp" alt="logo">
-                </svg>
+                  </svg><img src="logo.webp" alt="logo">
+                
               </div>
               <span class="font-headline text-headline-sm text-club-white">Kanti Student Club</span>
             </a>
@@ -606,7 +660,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </button>
     </div>
     <div class="w-full h-full flex items-center justify-center overflow-hidden">
-      <img id="lightbox-img" src alt class="max-w-full max-h-[870px] object-contain rounded-lg shadow-xl transition-transform duration-state-change origin-center select-none" data-stitch-vh="max-h-[870px]===max-h-[85vh]">
+      <img id="lightbox-img" src alt class="max-w-full max-h-[751px] object-contain rounded-lg shadow-xl transition-transform duration-state-change origin-center select-none" data-stitch-vh="max-h-[751px]===max-h-[85vh]">
     </div>
   </div>
 
@@ -618,6 +672,36 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         const isHidden = mobileMenu.classList.contains('hidden');
         mobileMenu.classList.toggle('hidden');
         menuBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+    }
+
+    const notificationWrapper = document.getElementById('notification-wrapper');
+    const notificationBtn = document.getElementById('notification-btn');
+    const notificationPanel = document.getElementById('notification-panel');
+    const notificationDot = document.getElementById('notification-dot');
+    if (notificationBtn && notificationPanel) {
+      notificationBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (notificationDot) {
+          notificationDot.classList.add('hidden');
+        }
+        const isHidden = notificationPanel.classList.contains('hidden');
+        notificationPanel.classList.toggle('hidden');
+        notificationBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+
+      document.addEventListener('click', (e) => {
+        if (notificationWrapper && !notificationWrapper.contains(e.target) && !notificationPanel.classList.contains('hidden')) {
+          notificationPanel.classList.add('hidden');
+          notificationBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !notificationPanel.classList.contains('hidden')) {
+          notificationPanel.classList.add('hidden');
+          notificationBtn.setAttribute('aria-expanded', 'false');
+        }
       });
     }
 
