@@ -115,7 +115,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
 </head>
 <body class="bg-club-white text-ink-text font-body antialiased">
-  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
     <!-- Shared Header -->
     <header class="sticky top-0 z-50 bg-club-white border-b border-light-outline-variant shadow-sm">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -158,14 +158,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <span class="inline-flex items-center rounded-full bg-club-white border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm text-dark-blue shrink-0">1 Upcoming</span>
                 </div>
 
-                <div class="divide-y divide-light-outline-variant max-h-[614px] overflow-y-auto" data-stitch-vh="max-h-[614px]===max-h-[60vh]">
+                <div class="divide-y divide-light-outline-variant max-h-[530px] overflow-y-auto" data-stitch-vh="max-h-[530px]===max-h-[60vh]">
                   <a href="Notices.html" class="block p-4 hover:bg-light-blue/60 transition-colors duration-state-change">
                     <div class="flex items-center justify-between gap-2 mb-1.5">
                       <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
-                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 12, 2026</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mangsir 28–29, 2083 B.S.</span>
                     </div>
-                    <h3 class="font-title text-title-md text-dark-blue leading-snug">Youth&#39;s innovation for policy building</h3>
-                    <p class="font-body text-body-sm text-ink-text mt-1 leading-relaxed text-pretty">Student innovation booths, live coding demos, and project showcases at Main Auditorium (10:00 AM).</p>
+                    <h3 class="font-title text-title-md text-dark-blue leading-snug">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h3>
+                    <p class="font-body text-body-sm text-ink-text mt-1 leading-relaxed text-pretty"> An interschool programme by Kanti Students Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.</p>
                   </a>
                 </div>
 
@@ -196,16 +196,76 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </header>
 
     <main class="flex-1">
-      <!-- Page Header & Highlighted Important Notice -->
-      <section class="bg-light-blue py-12 md:py-16 border-b border-light-outline-variant">
+      <!-- Program Brief & Document Pages -->
+      <section class="bg-club-white py-10 md:py-12 border-b border-light-outline-variant">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="max-w-2xl mb-8">
-            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-blue">Notice Board</h1>
-            <p class="font-body text-body-lg text-ink-text mt-2 text-pretty">Get the latest club news, meeting updates, registration information, and important notices for students.</p>
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+            <div class="max-w-3xl">
+              <div class="flex flex-wrap items-center gap-2 mb-3">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-3 py-1 font-label text-label-md">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">lightbulb</span>
+                  <span>Program Brief</span>
+                </span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mangsir 28–29, 2083 B.S.</span>
+              </div>
+              <h1 class="font-display text-display-lg-mobile md:text-headline-lg text-dark-blue">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h1>
+              <p class="font-body text-body-md text-ink-text mt-2 text-pretty">
+                An interschool programme by Kanti Students Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.
+              </p>
+            </div>
           </div>
 
+          <div class="bg-light-blue/30 rounded-xl border border-light-outline-variant shadow-sm overflow-hidden">
+            <div class="bg-light-blue px-4 sm:px-5 py-3 border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-2.5">
+                <span class="font-title text-title-md text-dark-blue">Program Guidelines</span>
+                <span id="doc-page-indicator" class="inline-flex items-center rounded-full bg-club-white border border-light-outline-variant px-2.5 py-0.5 font-mono text-mono-sm text-dark-blue tabular-nums">1 / 4</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="hidden sm:inline font-body text-body-sm text-light-on-surface-variant">Swipe or tap to view •</span>
+                <button id="doc-next-btn" type="button" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-4 py-1.5 font-label text-label-md hover:bg-dark-blue transition-colors">
+                  <span>Next Photo</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="doc-carousel" class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth" style="scrollbar-width: none; -ms-overflow-style: none;">
+              <div class="w-full shrink-0 snap-center p-3 sm:p-6 flex justify-center">
+                <button type="button" class="doc-zoom-btn block w-full max-w-xl cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-lg" data-src="1page.png" data-caption="Page 1 — Introduction, Objectives &amp; Programme Details">
+                  <img src="1page.png" alt="Youth&#39;s Problem Solving and Innovation Challenge 2083 - Page 1: Introduction, Objectives, and Programme Details" class="w-full h-auto object-contain bg-club-white rounded-lg border border-light-outline-variant shadow-sm">
+                </button>
+              </div>
+              <div class="w-full shrink-0 snap-center p-3 sm:p-6 flex justify-center">
+                <button type="button" class="doc-zoom-btn block w-full max-w-xl cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-lg" data-src="2page.png" data-caption="Page 2 — Participation Guidelines &amp; Suggested Areas">
+                  <img src="2page.png" alt="Youth&#39;s Problem Solving and Innovation Challenge 2083 - Page 2: Participation Guidelines and Suggested Areas of Exploration" class="w-full h-auto object-contain bg-club-white rounded-lg border border-light-outline-variant shadow-sm">
+                </button>
+              </div>
+              <div class="w-full shrink-0 snap-center p-3 sm:p-6 flex justify-center">
+                <button type="button" class="doc-zoom-btn block w-full max-w-xl cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-lg" data-src="3page.png" data-caption="Page 3 — Evaluation Criteria, Outcomes &amp; Conclusion">
+                  <img src="3page.png" alt="Youth&#39;s Problem Solving and Innovation Challenge 2083 - Page 3: Evaluation Criteria, Expected Outcomes, and Conclusion" class="w-full h-auto object-contain bg-club-white rounded-lg border border-light-outline-variant shadow-sm">
+                </button>
+              </div>
+              <div class="w-full shrink-0 snap-center p-3 sm:p-6 flex justify-center">
+                <button type="button" class="doc-zoom-btn block w-full max-w-xl cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-lg" data-src="4page.png" data-caption="Page 4 — Organiser &amp; Venue Details">
+                  <img src="4page.png" alt="Youth&#39;s Problem Solving and Innovation Challenge 2083 - Page 4: Organiser, School, Date, and Venue Details" class="w-full h-auto object-contain bg-club-white rounded-lg border border-light-outline-variant shadow-sm">
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Page Header & Highlighted Important Notice -->
+      <!-- <section class="bg-light-blue py-12 md:py-16 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl mb-8">
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg text-dark-blue">Notice Board</h2>
+            <p class="font-body text-body-lg text-ink-text mt-2 text-pretty">Get the latest club news, meeting updates, registration information, and important notices for students.</p>
+          </div> -->
+
           <!-- Highlighted Important Notice -->
-          <article class="bg-club-white rounded-xl border-2 border-primary-blue shadow-md p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <!-- <article class="bg-club-white rounded-xl border-2 border-primary-blue shadow-md p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div class="flex flex-col gap-3 max-w-3xl">
               <div class="flex flex-wrap items-center gap-3">
                 <span class="inline-flex items-center gap-1.5 rounded-full bg-warning-container text-on-warning-container px-3 py-1 font-label text-label-md">
@@ -224,9 +284,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span>Read More</span>
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
             </button>
-          </article>
-        </div>
-      </section>
+          </article> -->
+        </main></div>
+      
 
       <!-- Embedded Notice / Registration Form Section -->
       <section class="bg-club-white py-12 md:py-16 border-b border-light-outline-variant">
@@ -359,7 +419,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
         </div>
       </section>
-    </main>
+    
 
     <!-- Notice Detail Modal -->
     <div id="notice-modal" class="hidden fixed inset-0 z-50 bg-dark-blue/50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
@@ -377,6 +437,33 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <p id="modal-body" class="font-body text-body-md text-ink-text text-pretty"></p>
         <div class="pt-2 flex justify-end">
           <button id="modal-done" type="button" class="rounded-full bg-light-primary text-light-on-primary px-6 py-2.5 font-label text-label-md hover:bg-dark-blue transition-colors">Close Notice</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Document Page Lightbox Modal -->
+    <div id="doc-lightbox" class="hidden fixed inset-0 z-50 bg-dark-blue/90 flex flex-col" role="dialog" aria-modal="true" aria-labelledby="doc-lightbox-caption">
+      <div class="flex items-center justify-between gap-4 px-4 py-3 bg-dark-blue/95 border-b border-primary-blue/30 shrink-0">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span id="doc-lightbox-counter" class="inline-flex items-center rounded-full bg-club-white/15 px-2.5 py-0.5 font-mono text-mono-sm text-club-white tabular-nums shrink-0">1 / 4</span>
+          <h2 id="doc-lightbox-caption" class="font-title text-title-md text-club-white truncate"></h2>
+        </div>
+        <button id="doc-lightbox-close" type="button" aria-label="Close document preview" class="w-10 h-10 rounded-full bg-club-white/15 text-club-white flex items-center justify-center hover:bg-club-white/25 shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="doc-lightbox-track" class="flex-1 flex overflow-x-auto snap-x snap-mandatory scroll-smooth select-none" style="scrollbar-width: none; -ms-overflow-style: none;">
+        <div class="lb-slide w-full h-full shrink-0 snap-center flex items-center justify-center p-2 sm:p-4 overflow-hidden">
+          <img src="1page.png" alt="Page 1 — Introduction, Objectives &amp; Programme Details" draggable="false" class="lb-slide-img max-h-full max-w-full object-contain select-none rounded-md shadow-2xl" style="transform-origin: center center; will-change: transform;">
+        </div>
+        <div class="lb-slide w-full h-full shrink-0 snap-center flex items-center justify-center p-2 sm:p-4 overflow-hidden">
+          <img src="2page.png" alt="Page 2 — Participation Guidelines &amp; Suggested Areas" draggable="false" class="lb-slide-img max-h-full max-w-full object-contain select-none rounded-md shadow-2xl" style="transform-origin: center center; will-change: transform;">
+        </div>
+        <div class="lb-slide w-full h-full shrink-0 snap-center flex items-center justify-center p-2 sm:p-4 overflow-hidden">
+          <img src="3page.png" alt="Page 3 — Evaluation Criteria, Outcomes &amp; Conclusion" draggable="false" class="lb-slide-img max-h-full max-w-full object-contain select-none rounded-md shadow-2xl" style="transform-origin: center center; will-change: transform;">
+        </div>
+        <div class="lb-slide w-full h-full shrink-0 snap-center flex items-center justify-center p-2 sm:p-4 overflow-hidden">
+          <img src="4page.png" alt="Page 4 — Organiser &amp; Venue Details" draggable="false" class="lb-slide-img max-h-full max-w-full object-contain select-none rounded-md shadow-2xl" style="transform-origin: center center; will-change: transform;">
         </div>
       </div>
     </div>
@@ -454,7 +541,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </div>
     </footer>
-  </div>
+  
 
   <script>
     const menuBtn = document.getElementById('mobile-menu-btn');
@@ -537,6 +624,274 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         btn.addEventListener('click', () => modal.classList.add('hidden'));
       }
     });
+
+    const docLightbox = document.getElementById('doc-lightbox');
+    const docLightboxTrack = document.getElementById('doc-lightbox-track');
+    const docLightboxCounter = document.getElementById('doc-lightbox-counter');
+    const docLightboxCaption = document.getElementById('doc-lightbox-caption');
+    const docLightboxClose = document.getElementById('doc-lightbox-close');
+    const lbSlides = Array.from(document.querySelectorAll('#doc-lightbox-track .lb-slide'));
+    const lbImgs = Array.from(document.querySelectorAll('#doc-lightbox-track .lb-slide-img'));
+
+    const lbCaptions = [
+      'Page 1 — Introduction, Objectives & Programme Details',
+      'Page 2 — Participation Guidelines & Suggested Areas',
+      'Page 3 — Evaluation Criteria, Outcomes & Conclusion',
+      'Page 4 — Organiser & Venue Details'
+    ];
+
+    let lbIndex = 0;
+    let lbScale = 1;
+    let lbTx = 0;
+    let lbTy = 0;
+    let pinchStartDist = 0;
+    let pinchStartScale = 1;
+    let pinchStartTx = 0;
+    let pinchStartTy = 0;
+    let pinchMidX = 0;
+    let pinchMidY = 0;
+    let panStartX = 0;
+    let panStartY = 0;
+    let isMousePanning = false;
+    let lastTapTime = 0;
+
+    function getActiveImg() {
+      return lbImgs[lbIndex] || null;
+    }
+
+    function getActiveSlide() {
+      return lbSlides[lbIndex] || null;
+    }
+
+    function updateLbHeader(idx) {
+      lbIndex = Math.min(lbImgs.length - 1, Math.max(0, idx));
+      if (docLightboxCounter) docLightboxCounter.textContent = (lbIndex + 1) + ' / ' + lbImgs.length;
+      if (docLightboxCaption) docLightboxCaption.textContent = lbCaptions[lbIndex] || '';
+    }
+
+    function clampLbPan() {
+      const slide = getActiveSlide();
+      const img = getActiveImg();
+      if (!slide || !img) return;
+      if (lbScale <= 1) {
+        lbTx = 0;
+        lbTy = 0;
+        return;
+      }
+      const maxX = Math.max(0, (img.offsetWidth * lbScale - slide.clientWidth) / 2 + 24);
+      const maxY = Math.max(0, (img.offsetHeight * lbScale - slide.clientHeight) / 2 + 24);
+      lbTx = Math.min(maxX, Math.max(-maxX, lbTx));
+      lbTy = Math.min(maxY, Math.max(-maxY, lbTy));
+    }
+
+    function applyLbTransform() {
+      const img = getActiveImg();
+      if (!img) return;
+      clampLbPan();
+      img.style.transform = 'translate3d(' + lbTx + 'px, ' + lbTy + 'px, 0) scale(' + lbScale + ')';
+      img.style.cursor = lbScale > 1 ? 'grab' : 'zoom-in';
+      if (docLightboxTrack) {
+        docLightboxTrack.style.overflowX = lbScale > 1 ? 'hidden' : 'auto';
+      }
+    }
+
+    function resetLbTransform() {
+      lbScale = 1;
+      lbTx = 0;
+      lbTy = 0;
+      lbImgs.forEach((im) => {
+        im.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
+        im.style.cursor = 'zoom-in';
+      });
+      if (docLightboxTrack) {
+        docLightboxTrack.style.overflowX = 'auto';
+      }
+    }
+
+    function closeLb() {
+      if (!docLightbox) return;
+      docLightbox.classList.add('hidden');
+      document.body.style.overflow = '';
+      resetLbTransform();
+    }
+
+    const zoomBtns = Array.from(document.querySelectorAll('.doc-zoom-btn'));
+    zoomBtns.forEach((btn, idx) => {
+      btn.addEventListener('click', () => {
+        if (!docLightbox || !docLightboxTrack) return;
+        resetLbTransform();
+        updateLbHeader(idx);
+        docLightbox.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+        requestAnimationFrame(() => {
+          const w = docLightboxTrack.clientWidth || 1;
+          docLightboxTrack.scrollTo({ left: idx * w, behavior: 'auto' });
+        });
+      });
+    });
+
+    if (docLightboxTrack) {
+      docLightboxTrack.addEventListener('scroll', () => {
+        if (lbScale > 1) return;
+        const w = docLightboxTrack.clientWidth || 1;
+        const idx = Math.round(docLightboxTrack.scrollLeft / w);
+        if (idx !== lbIndex) {
+          resetLbTransform();
+          updateLbHeader(idx);
+        }
+      }, { passive: true });
+
+      docLightboxTrack.addEventListener('touchstart', (e) => {
+        const slide = getActiveSlide();
+        if (!slide) return;
+        if (e.touches.length === 2) {
+          const dx = e.touches[0].clientX - e.touches[1].clientX;
+          const dy = e.touches[0].clientY - e.touches[1].clientY;
+          pinchStartDist = Math.hypot(dx, dy);
+          pinchStartScale = lbScale;
+          pinchStartTx = lbTx;
+          pinchStartTy = lbTy;
+          const rect = slide.getBoundingClientRect();
+          pinchMidX = (e.touches[0].clientX + e.touches[1].clientX) / 2 - (rect.left + rect.width / 2);
+          pinchMidY = (e.touches[0].clientY + e.touches[1].clientY) / 2 - (rect.top + rect.height / 2);
+        } else if (e.touches.length === 1) {
+          const now = Date.now();
+          if (now - lastTapTime < 280) {
+            if (lbScale > 1) {
+              resetLbTransform();
+            } else {
+              const rect = slide.getBoundingClientRect();
+              const tapX = e.touches[0].clientX - (rect.left + rect.width / 2);
+              const tapY = e.touches[0].clientY - (rect.top + rect.height / 2);
+              lbScale = 2.4;
+              lbTx = -tapX * (lbScale - 1);
+              lbTy = -tapY * (lbScale - 1);
+              applyLbTransform();
+            }
+            lastTapTime = 0;
+          } else {
+            lastTapTime = now;
+          }
+          panStartX = e.touches[0].clientX - lbTx;
+          panStartY = e.touches[0].clientY - lbTy;
+        }
+      }, { passive: true });
+
+      docLightboxTrack.addEventListener('touchmove', (e) => {
+        if (e.touches.length === 2 && pinchStartDist > 0) {
+          e.preventDefault();
+          const dx = e.touches[0].clientX - e.touches[1].clientX;
+          const dy = e.touches[0].clientY - e.touches[1].clientY;
+          const dist = Math.hypot(dx, dy);
+          const nextScale = Math.min(5, Math.max(1, pinchStartScale * (dist / pinchStartDist)));
+          const ratio = nextScale / pinchStartScale;
+          lbScale = nextScale;
+          lbTx = pinchMidX - (pinchMidX - pinchStartTx) * ratio;
+          lbTy = pinchMidY - (pinchMidY - pinchStartTy) * ratio;
+          applyLbTransform();
+        } else if (e.touches.length === 1 && lbScale > 1) {
+          e.preventDefault();
+          lbTx = e.touches[0].clientX - panStartX;
+          lbTy = e.touches[0].clientY - panStartY;
+          applyLbTransform();
+        }
+      }, { passive: false });
+
+      docLightboxTrack.addEventListener('touchend', (e) => {
+        if (e.touches.length < 2) {
+          pinchStartDist = 0;
+        }
+        if (e.touches.length === 1) {
+          panStartX = e.touches[0].clientX - lbTx;
+          panStartY = e.touches[0].clientY - lbTy;
+        }
+      });
+
+      docLightboxTrack.addEventListener('wheel', (e) => {
+        const slide = getActiveSlide();
+        if (!slide) return;
+        if (Math.abs(e.deltaX) > Math.abs(e.deltaY) && lbScale === 1) return;
+        e.preventDefault();
+        const rect = slide.getBoundingClientRect();
+        const curX = e.clientX - (rect.left + rect.width / 2);
+        const curY = e.clientY - (rect.top + rect.height / 2);
+        const prevScale = lbScale;
+        const delta = e.deltaY < 0 ? 1.15 : 1 / 1.15;
+        lbScale = Math.min(5, Math.max(1, lbScale * delta));
+        const ratio = lbScale / prevScale;
+        lbTx = curX - (curX - lbTx) * ratio;
+        lbTy = curY - (curY - lbTy) * ratio;
+        applyLbTransform();
+      }, { passive: false });
+
+      docLightboxTrack.addEventListener('mousedown', (e) => {
+        const img = getActiveImg();
+        if (lbScale <= 1 || !img) return;
+        isMousePanning = true;
+        panStartX = e.clientX - lbTx;
+        panStartY = e.clientY - lbTy;
+        img.style.cursor = 'grabbing';
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        if (!isMousePanning) return;
+        lbTx = e.clientX - panStartX;
+        lbTy = e.clientY - panStartY;
+        applyLbTransform();
+      });
+
+      window.addEventListener('mouseup', () => {
+        if (isMousePanning) {
+          isMousePanning = false;
+          applyLbTransform();
+        }
+      });
+    }
+
+    if (docLightboxClose && docLightbox) {
+      docLightboxClose.addEventListener('click', closeLb);
+      docLightboxTrack.addEventListener('click', (e) => {
+        if (e.target.classList.contains('lb-slide') && lbScale === 1) closeLb();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (docLightbox.classList.contains('hidden')) return;
+        if (e.key === 'Escape') {
+          closeLb();
+        } else if (e.key === 'ArrowRight' && lbScale === 1 && docLightboxTrack) {
+          const next = Math.min(lbImgs.length - 1, lbIndex + 1);
+          docLightboxTrack.scrollTo({ left: next * (docLightboxTrack.clientWidth || 1), behavior: 'smooth' });
+        } else if (e.key === 'ArrowLeft' && lbScale === 1 && docLightboxTrack) {
+          const prev = Math.max(0, lbIndex - 1);
+          docLightboxTrack.scrollTo({ left: prev * (docLightboxTrack.clientWidth || 1), behavior: 'smooth' });
+        }
+      });
+    }
+
+    const docCarousel = document.getElementById('doc-carousel');
+    const docNextBtn = document.getElementById('doc-next-btn');
+    const docPageIndicator = document.getElementById('doc-page-indicator');
+
+    if (docCarousel) {
+      const totalSlides = 4;
+      const updateIndicator = () => {
+        const w = docCarousel.clientWidth || 1;
+        const idx = Math.min(totalSlides - 1, Math.max(0, Math.round(docCarousel.scrollLeft / w)));
+        if (docPageIndicator) {
+          docPageIndicator.textContent = (idx + 1) + ' / ' + totalSlides;
+        }
+      };
+
+      docCarousel.addEventListener('scroll', updateIndicator, { passive: true });
+
+      if (docNextBtn) {
+        docNextBtn.addEventListener('click', () => {
+          const w = docCarousel.clientWidth || 1;
+          const idx = Math.round(docCarousel.scrollLeft / w);
+          const nextIdx = (idx + 1) % totalSlides;
+          docCarousel.scrollTo({ left: nextIdx * w, behavior: 'smooth' });
+        });
+      }
+    }
   </script>
 
 
