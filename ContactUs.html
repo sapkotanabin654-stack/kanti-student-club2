@@ -2,6 +2,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us — Kanti Student Club</title>
+  <link rel="preconnect" href="https://kanti-student-club-api.onrender.com">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -483,6 +484,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     //   });
     // }
 
+// Pre-warm Render API in the background while the user fills out the form
+fetch('https://kanti-student-club-api.onrender.com/', { mode: 'no-cors' }).catch(() => {});
+
 const contactForm = document.getElementById('contact-form');
 const formSuccess = document.getElementById('form-success');
 
@@ -491,10 +495,20 @@ if (contactForm && formSuccess) {
     e.preventDefault();
 
     const submitButton = contactForm.querySelector('button[type="submit"]');
+    const buttonLabel = submitButton ? submitButton.querySelector('span[data-design-text-token]') : null;
+    const originalLabel = buttonLabel ? buttonLabel.textContent : 'Send Message';
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 15000);
 
     try {
-      submitButton.disabled = true;
-      formSuccess.classList.add('hidden');
+      if (submitButton) {
+        submitButton.disabled = true;
+        submitButton.classList.add('opacity-75', 'cursor-wait');
+      }
+      if (buttonLabel) buttonLabel.textContent = 'Sending...';
+      formSuccess.classList.remove('hidden', 'text-success', 'text-light-error');
+      formSuccess.classList.add('text-dark-blue');
+      formSuccess.textContent = 'Sending your message...';
 
       const formData = new FormData(contactForm);
 
@@ -503,6 +517,7 @@ if (contactForm && formSuccess) {
         headers: {
           'Content-Type': 'application/json'
         },
+        signal: controller.signal,
         body: JSON.stringify({
           full_name: formData.get('full_name'),
           email: formData.get('email'),
@@ -517,16 +532,25 @@ if (contactForm && formSuccess) {
         throw new Error(result.message || 'Failed to send message.');
       }
 
-      formSuccess.textContent = result.message;
-      formSuccess.classList.remove('hidden');
+      formSuccess.classList.remove('text-dark-blue', 'text-light-error');
+      formSuccess.classList.add('text-success');
+      formSuccess.textContent = result.message || 'Thank you! Your message has been received by Kanti Student Club.';
       contactForm.reset();
 
     } catch (error) {
-      formSuccess.textContent = error.message;
-      formSuccess.classList.remove('hidden');
+      formSuccess.classList.remove('text-dark-blue', 'text-success');
+      formSuccess.classList.add('text-light-error');
+      formSuccess.textContent = error.name === 'AbortError'
+        ? 'The server is taking longer than usual. Please try again in a moment.'
+        : (error.message || 'Failed to send message.');
 
     } finally {
-      submitButton.disabled = false;
+      clearTimeout(timeoutId);
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.classList.remove('opacity-75', 'cursor-wait');
+      }
+      if (buttonLabel) buttonLabel.textContent = originalLabel;
     }
   });
 }
