@@ -162,7 +162,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <a href="Notices.html" class="block p-4 hover:bg-light-blue/60 transition-colors duration-state-change">
                     <div class="flex items-center justify-between gap-2 mb-1.5">
                       <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
-                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mangsir 28–29, 2083 B.S.</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mangsir 28, 2083 B.S.</span>
                     </div>
                     <h3 class="font-title text-title-md text-dark-blue leading-snug">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h3>
                     <p class="font-body text-body-sm text-ink-text mt-1 leading-relaxed text-pretty">An interschool programme by Kanti Students Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.</p>
@@ -205,26 +205,30 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
 
           <!-- Featured Event -->
-          <article class="bg-club-white rounded-xl border border-light-outline-variant shadow-md overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
-            <div class="lg:col-span-6">
-              <img src="teachersday.png" alt="Kanti Student Club Teacher&#39;s Day appreciation event" class="w-full h-64 lg:h-full object-cover">
+          <article class="bg-club-white rounded-xl border-2 border-primary-blue shadow-md p-6 md:p-8 flex flex-col justify-between gap-5">
+            <div class="flex flex-col gap-3">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-flex items-center gap-1 rounded-full bg-warning-container text-on-warning-container px-3 py-1 font-label text-label-md">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">campaign</span>
+                  <span>Upcoming New</span>
+                </span>
+                <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-3 py-1 font-label text-label-md">Interschool Programme</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mangsir 28, 2083 B.S.</span>
+              </div>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-md text-dark-blue">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h2>
+              <p class="font-body text-body-md text-ink-text text-pretty">
+                An interschool programme by Kanti Students Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.
+              </p>
+              <p class="font-body text-body-md text-ink-text text-pretty">
+                Theme: Identifying Problems, Analysing Systems and Developing Practical Solutions for Nepal. Participants will present their findings through compulsory PowerPoint presentations at Kanti Secondary School.
+              </p>
             </div>
-            <div class="lg:col-span-6 p-6 md:p-8 flex flex-col justify-between gap-5">
-              <div class="flex flex-col gap-3">
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-3 py-1 font-label text-label-md">Featured Event</span>
-                </div>
-                <h2 class="font-headline text-headline-lg-mobile md:text-headline-md text-dark-blue">A Token of Appreciation on Teacher&#39;s Day</h2>
-                <p class="font-body text-body-md text-ink-text text-pretty">
-                  On the occasion of Teachers&#39; Day, Kanti Student Club gifted pens and markers to our respected teachers as a small token of love, gratitude, and appreciation for their dedication and guidance.
-                </p>
-                <p class="font-body text-body-md text-ink-text text-pretty">
-                  Teachers play an invaluable role in shaping our future, and this small gesture is our way of expressing heartfelt gratitude for their endless support, knowledge, and inspiration. Happy Teachers&#39; Day to all our respected teachers!
-                </p>
-              </div>
-              <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
-                <span class="font-label text-label-md text-dark-blue">With love and respect, Kanti Student Club</span>
-              </div>
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
+              <span class="font-label text-label-md text-dark-blue">Organised by Kanti Students Club</span>
+              <a href="Notices.html" class="inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-2.5 font-label text-label-md hover:bg-dark-blue transition-colors">
+                <span>View Full Notice</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
             </div>
           </article>
         </div>
@@ -252,7 +256,44 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="mb-14">
             <h2 class="font-headline text-headline-md text-dark-blue mb-6"> Featured Events</h2>
             <div id="events-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+              <!-- Upcoming Event -->
+              <article class="event-card bg-club-white rounded-lg border border-primary-blue shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover hover:-translate-y-0.5 hover:shadow-md" data-status="upcoming" data-search="youth problem solving innovation challenge 2083 mangsir kanti secondary school nepal interschool">
+                <div class="p-6 flex flex-col gap-3">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-3 py-0.5 font-label text-label-md">Upcoming</span>
+                    <span class="inline-flex items-center rounded-full bg-warning-container text-on-warning-container px-3 py-0.5 font-label text-label-md">New Notice</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-dark-blue">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h3>
+                  <div class="flex flex-col gap-1 font-body text-body-sm text-light-on-surface-variant">
+                    <span class="flex items-center gap-1.5 tabular-nums"><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">calendar_month</span>Mangsir 28, 2083 B.S.</span>
+                    <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">location_on</span>Kanti Secondary School</span>
+                  </div>
+                  <p class="font-body text-body-md text-ink-text text-pretty">An interschool programme by Kanti Students Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.</p>
+                </div>
+                <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between">
+                  <span class="font-label text-label-md text-dark-blue">Interschool Programme</span>
+                  <a href="Notices.html" class="font-label text-label-md text-light-primary hover:text-primary-blue">View Notice →</a>
+                </footer>
+              </article>
+
               <!-- Event 1 -->
+              <article class="event-card bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover hover:-translate-y-0.5 hover:shadow-md" data-status="completed" data-search="token of appreciation teachers day pens markers gratitude">
+                <div>
+                  <img src="teachersday.png" alt="Kanti Student Club Teacher&#39;s Day appreciation event" class="w-full h-48 object-cover">
+                  <div class="p-6 flex flex-col gap-3">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <span class="inline-flex items-center rounded-full bg-light-surface-variant text-light-on-surface-variant px-3 py-0.5 font-label text-label-md">Completed</span>
+                    </div>
+                    <h3 class="font-title text-title-lg text-dark-blue">A Token of Appreciation on Teacher&#39;s Day</h3>
+                    <p class="font-body text-body-md text-ink-text text-pretty">On the occasion of Teachers&#39; Day, Kanti Student Club gifted pens and markers to our respected teachers as a small token of love, gratitude, and appreciation for their dedication and guidance.</p>
+                  </div>
+                </div>
+                <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between">
+                  <span class="font-label text-label-md text-light-on-surface-variant">With love and respect</span>
+                </footer>
+              </article>
+
+              <!-- Event 2 -->
               <article class="event-card bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover hover:-translate-y-0.5 hover:shadow-md" data-status="completed" data-search="standing together for bhote koshi solidarity flood">
                 <div>
                   <img src="bhotekhoshi.jpg" alt="Standing Together for Bhote Koshi" class="w-full h-48 object-cover">
