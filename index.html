@@ -646,8 +646,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <!-- Photo-Only Lightbox (isolated photo zoom) -->
-  <div id="photo-lightbox" class="hidden fixed inset-0 z-50 bg-dark-blue/90 flex items-center justify-center p-4 overflow-hidden touch-none" role="dialog" aria-modal="true" aria-label="Photo preview">
-    <div class="fixed top-4 right-4 z-50 flex items-center gap-2">
+  <div id="photo-lightbox" class="hidden fixed inset-0 z-[60] bg-dark-blue/90 flex items-center justify-center p-4 overflow-hidden touch-none" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <div class="fixed top-4 right-4 z-[60] flex items-center gap-2">
       <button id="lightbox-zoom-out" type="button" aria-label="Zoom out photo" class="w-10 h-10 rounded-full bg-club-white text-dark-blue shadow-md flex items-center justify-center hover:bg-light-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors">
         <span class="material-symbols-outlined text-title-lg" aria-hidden="true">zoom_out</span>
       </button>
@@ -676,6 +676,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
         </button>
       </div>
+
+      <img src="banner.png" alt="Students collaborating on the Youth&#39;s Problem Solving &amp; Innovation Challenge" class="w-full h-40 object-cover border-b border-light-outline-variant" data-stitch-original-src="bd564e0b8d96ee53===../images/innovation_challenge_popup.jpg">
 
       <div class="p-5 flex flex-col gap-3">
         <div class="flex items-center justify-between gap-2">
@@ -728,7 +730,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         }
       });
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !welcomeModal.classList.contains('hidden')) {
+        const lightboxEl = document.getElementById('photo-lightbox');
+        if (e.key === 'Escape' && !welcomeModal.classList.contains('hidden') && (!lightboxEl || lightboxEl.classList.contains('hidden'))) {
           closeWelcomeModal();
         }
       });
@@ -809,7 +812,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     };
 
     if (lightbox && lightboxImg) {
-      document.querySelectorAll('main img').forEach((img) => {
+      document.querySelectorAll('main img, #welcome-event-modal img').forEach((img) => {
         img.classList.add('cursor-pointer');
         img.addEventListener('click', (e) => {
           e.stopPropagation();
