@@ -1,6 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -9,20 +7,30 @@
 
   <!-- Primary SEO -->
   <title>Kanti Student Club | Official Website</title>
-  <meta name="description" content="Visit the official website of Kanti Student Club at Kanti Secondary School, Butwal, Nepal. Discover student-led programs, events, notices, leadership activities and community initiatives.">
+  <meta name="description" content="Discover Kanti Student Club, its activities, programs, events, board members, notices, and opportunities to participate in student initiatives at Kanti Secondary School in Butwal, Nepal.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://kanti-student-club2-1.onrender.com/">
   <meta name="theme-color" content="#174A78">
 
+  <!-- Performance hints -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <!-- Social sharing metadata -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kanti Student Club">
+  <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Kanti Student Club | Official Website">
-  <meta property="og:description" content="Discover student-led programs, events, notices, leadership activities and community initiatives at Kanti Student Club in Butwal, Nepal.">
+  <meta property="og:description" content="Discover Kanti Student Club, its activities, programs, events, board members, notices, and opportunities to participate in student initiatives at Kanti Secondary School in Butwal, Nepal.">
   <meta property="og:url" content="https://kanti-student-club2-1.onrender.com/">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://kanti-student-club2-1.onrender.com/home.jpeg">
+  <meta property="og:image:alt" content="Kanti Student Club members collaborating at Kanti Secondary School">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kanti Student Club | Official Website">
+  <meta name="twitter:description" content="Discover Kanti Student Club, its activities, programs, events, board members, notices, and opportunities to participate in student initiatives.">
+  <meta name="twitter:image" content="https://kanti-student-club2-1.onrender.com/home.jpeg">
 
-  <!-- Structured data: identifies the website and the club without adding unverified claims -->
+  <!-- Structured data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -33,13 +41,20 @@
         "url": "https://kanti-student-club2-1.onrender.com/",
         "name": "Kanti Student Club",
         "description": "The official website of Kanti Student Club at Kanti Secondary School in Butwal, Nepal.",
-        "inLanguage": "en"
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://kanti-student-club2-1.onrender.com/#organization"
+        }
       },
       {
         "@type": "Organization",
         "@id": "https://kanti-student-club2-1.onrender.com/#organization",
         "name": "Kanti Student Club",
         "url": "https://kanti-student-club2-1.onrender.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://kanti-student-club2-1.onrender.com/logo.webp"
+        },
         "email": "kantistudentclub0503@gmail.com",
         "address": {
           "@type": "PostalAddress",
@@ -51,6 +66,32 @@
         "sameAs": [
           "https://www.facebook.com/profile.php?id=100078182717551",
           "https://instagram.com/kantistudentclub"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://kanti-student-club2-1.onrender.com/#webpage",
+        "url": "https://kanti-student-club2-1.onrender.com/",
+        "name": "Kanti Student Club | Official Website",
+        "description": "Discover Kanti Student Club, its activities, programs, events, board members, notices, and opportunities to participate in student initiatives at Kanti Secondary School in Butwal, Nepal.",
+        "isPartOf": {
+          "@id": "https://kanti-student-club2-1.onrender.com/#website"
+        },
+        "about": {
+          "@id": "https://kanti-student-club2-1.onrender.com/#organization"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://kanti-student-club2-1.onrender.com/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kanti-student-club2-1.onrender.com/"
+          }
         ]
       }
     ]
@@ -189,8 +230,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-20">
           <a href="/" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-md">
-            <div class="w-10 h-10 rounded-md bg-light-blue border border-light-outline-variant flex items-center justify-center text-dark-blue shrink-0 overflow-hidden">
-              <img src="logo.webp" alt="Kanti Student Club logo" class="w-full h-full object-contain">
+            <div class="w-10 h-10 rounded-md bg-light-blue border border-light-outline-variant flex items-center justify-center text-dark-blue shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                </svg><img src="logo.webp" alt="Kanti Student Club logo">
+              
             </div>
             <div class="flex flex-col">
               <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-blue leading-none">Kanti Student Club</span>
@@ -230,8 +273,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                       <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
                       <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mangsir 28, 2083 B.S.</span>
                     </div>
-                    <h3 class="font-title text-title-md text-dark-blue leading-snug">Youth's Problem Solving &amp; Innovation Challenge – 2083</h3>
-                    <p class="font-body text-body-sm text-ink-text mt-1 leading-relaxed text-pretty">An interschool programme by Kanti Student Club where teams of 1–3 students identify real-world problems in Nepal's systems and present practical, research-based solutions.</p>
+                    <h3 class="font-title text-title-md text-dark-blue leading-snug">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h3>
+                    <p class="font-body text-body-sm text-ink-text mt-1 leading-relaxed text-pretty">An interschool programme by Kanti Student Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.</p>
                   </a>
                 </div>
 
@@ -308,13 +351,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
             <article class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:shadow-md">
               <div>
-                <img src="teachersday.png" alt="Kanti Student Club's Teachers' Day appreciation activity" class="w-full h-48 object-cover" loading="lazy">
+                <img src="teachersday.png" alt="Kanti Student Club&#39;s Teachers&#39; Day appreciation activity" class="w-full h-48 object-cover" loading="lazy">
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-center justify-between gap-2">
                     <span class="inline-flex items-center rounded-full bg-success-container text-on-success-container px-3 py-1 font-label text-label-md">Completed</span>
                   </div>
-                  <h3 class="font-title text-title-lg text-dark-blue">A Token of Appreciation on Teachers' Day</h3>
-                  <p class="font-body text-body-md text-ink-text text-pretty">On the occasion of Teachers' Day, Kanti Student Club gifted pens and markers to our respected teachers as a small token of love, gratitude and appreciation for their dedication and guidance. This gesture expresses our heartfelt gratitude for their support, knowledge and inspiration.</p>
+                  <h3 class="font-title text-title-lg text-dark-blue">A Token of Appreciation on Teachers&#39; Day</h3>
+                  <p class="font-body text-body-md text-ink-text text-pretty">On the occasion of Teachers&#39; Day, Kanti Student Club gifted pens and markers to our respected teachers as a small token of love, gratitude and appreciation for their dedication and guidance. This gesture expresses our heartfelt gratitude for their support, knowledge and inspiration.</p>
                 </div>
               </div>
               <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between">
@@ -404,8 +447,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <span class="inline-flex items-center rounded-full bg-warning-container text-on-warning-container px-3 py-1 font-label text-label-md">Notice</span>
                   <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mangsir 28, 2083 B.S.</span>
                 </div>
-                <h3 class="font-title text-title-lg text-dark-blue">Youth's Problem Solving &amp; Innovation Challenge – 2083</h3>
-                <p class="font-body text-body-md text-ink-text text-pretty">An interschool programme by Kanti Student Club where teams of 1–3 students identify real-world problems in Nepal's systems and present practical, research-based solutions.</p>
+                <h3 class="font-title text-title-lg text-dark-blue">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h3>
+                <p class="font-body text-body-md text-ink-text text-pretty">An interschool programme by Kanti Student Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.</p>
               </div>
               <a href="Notices.html" class="inline-flex items-center gap-1 font-label text-label-md text-dark-blue hover:text-primary-blue self-start">
                 <span>Read More</span>
@@ -477,8 +520,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           <div class="flex flex-col gap-4">
             <a href="/" class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-md bg-club-white flex items-center justify-center shrink-0 overflow-hidden">
-                <img src="logo.webp" alt="Kanti Student Club logo" class="w-full h-full object-contain">
+              <div class="w-10 h-10 rounded-md bg-club-white flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  </svg><img src="logo.webp" alt="Kanti Student Club logo">
+                
               </div>
               <span class="font-headline text-headline-sm text-club-white">Kanti Student Club</span>
             </a>
@@ -553,7 +598,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </button>
     </div>
     <div class="w-full h-full flex items-center justify-center overflow-hidden">
-      <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[751px] object-contain rounded-lg shadow-xl transition-transform duration-state-change origin-center select-none">
+      <img id="lightbox-img" src alt class="max-w-full max-h-[751px] object-contain rounded-lg shadow-xl transition-transform duration-state-change origin-center select-none">
     </div>
   </div>
 
@@ -570,15 +615,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </button>
       </div>
 
-      <img src="banner.png" alt="Students collaborating on the Youth's Problem Solving and Innovation Challenge" class="w-full h-40 object-cover border-b border-light-outline-variant" loading="lazy">
+      <img src="banner.png" alt="Students collaborating on the Youth&#39;s Problem Solving and Innovation Challenge" class="w-full h-40 object-cover border-b border-light-outline-variant" loading="lazy">
 
       <div class="p-5 flex flex-col gap-3">
         <div class="flex items-center justify-between gap-2">
           <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
           <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mangsir 28, 2083 B.S.</span>
         </div>
-        <h2 id="welcome-event-title" class="font-headline text-headline-sm text-dark-blue leading-snug text-balance">Youth's Problem Solving &amp; Innovation Challenge – 2083</h2>
-        <p class="font-body text-body-sm text-ink-text leading-relaxed text-pretty">An interschool programme by Kanti Student Club where teams of 1–3 students identify real-world problems in Nepal's systems and present practical, research-based solutions.</p>
+        <h2 id="welcome-event-title" class="font-headline text-headline-sm text-dark-blue leading-snug text-balance">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h2>
+        <p class="font-body text-body-sm text-ink-text leading-relaxed text-pretty">An interschool programme by Kanti Student Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.</p>
         <div class="pt-3 mt-1 border-t border-light-outline-variant flex items-center justify-between gap-3">
           <a href="Notices.html" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-label text-label-md hover:bg-dark-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors duration-state-change">
             <span>View Notice</span>
@@ -773,5 +818,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       });
     }
   </script>
-</body>
-</html>
+
+
+</body></html>
