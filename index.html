@@ -1,17 +1,62 @@
-<!DOCTYPE html><html lang="en"><head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Google Search Console verification:
-       Replace the placeholder below with the COMPLETE HTML tag copied from Google Search Console.
-       Keep this tag inside the <head> section. -->
-  <meta name="google-site-verification" content="SbLBxhqyt8nsEdwHC0rzYJAoOZwM3b6PXTxmDg8mNSQ" />
+  <!-- Google Search Console ownership verification -->
+  <meta name="google-site-verification" content="SbLBxhqyt8nsEdwHC0rzYJAoOZwM3b6PXTxmDg8mNSQ">
 
-  <!-- Basic SEO information -->
-  <title>Kanti Student Club | Learn, Lead and Grow</title>
-  <meta name="description" content="Welcome to Kanti Student Club in Butwal, Nepal. Explore our student programs, events, notices, leadership activities and community initiatives.">
-  <meta name="robots" content="index, follow">
+  <!-- Primary SEO -->
+  <title>Kanti Student Club | Official Website</title>
+  <meta name="description" content="Visit the official website of Kanti Student Club at Kanti Secondary School, Butwal, Nepal. Discover student-led programs, events, notices, leadership activities and community initiatives.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://kanti-student-club2-1.onrender.com/">
+  <meta name="theme-color" content="#174A78">
+
+  <!-- Social sharing metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kanti Student Club">
+  <meta property="og:title" content="Kanti Student Club | Official Website">
+  <meta property="og:description" content="Discover student-led programs, events, notices, leadership activities and community initiatives at Kanti Student Club in Butwal, Nepal.">
+  <meta property="og:url" content="https://kanti-student-club2-1.onrender.com/">
+  <meta name="twitter:card" content="summary">
+
+  <!-- Structured data: identifies the website and the club without adding unverified claims -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://kanti-student-club2-1.onrender.com/#website",
+        "url": "https://kanti-student-club2-1.onrender.com/",
+        "name": "Kanti Student Club",
+        "description": "The official website of Kanti Student Club at Kanti Secondary School in Butwal, Nepal.",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://kanti-student-club2-1.onrender.com/#organization",
+        "name": "Kanti Student Club",
+        "url": "https://kanti-student-club2-1.onrender.com/",
+        "email": "kantistudentclub0503@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Kanti Secondary School, Butwal-04",
+          "addressLocality": "Butwal",
+          "addressRegion": "Rupandehi",
+          "addressCountry": "NP"
+        },
+        "sameAs": [
+          "https://www.facebook.com/profile.php?id=100078182717551",
+          "https://instagram.com/kantistudentclub"
+        ]
+      }
+    ]
+  }
+  </script>
+
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -56,7 +101,7 @@ globalThis.tailwind.config = {
         'light-surface-variant': '#EAF1FC',
         'light-on-surface-variant': '#404850',
         'light-outline': '#707881',
-        'light-outline-variant': '#CBD8E6',
+        'light-outline-variant': '#CBD8E6'
       },
       borderRadius: {
         'sm': '6px',
@@ -64,7 +109,7 @@ globalThis.tailwind.config = {
         'md': '12px',
         'lg': '16px',
         'xl': '24px',
-        'full': '9999px',
+        'full': '9999px'
       },
       spacing: {
         'gutter-xs': '4px',
@@ -73,7 +118,7 @@ globalThis.tailwind.config = {
         'gutter-lg': '24px',
         'gutter-xl': '32px',
         'section': '64px',
-        'page-margin': '24px',
+        'page-margin': '24px'
       },
       fontFamily: {
         'display': ['"Afacad Flux"', 'sans-serif'],
@@ -81,7 +126,7 @@ globalThis.tailwind.config = {
         'title': ['"Instrument Sans"', 'sans-serif'],
         'body': ['"Instrument Sans"', 'sans-serif'],
         'label': ['"Instrument Sans"', 'sans-serif'],
-        'mono': ['"Source Code Pro"', 'monospace'],
+        'mono': ['"Source Code Pro"', 'monospace']
       },
       fontSize: {
         'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.75px', fontWeight: '700' }],
@@ -94,47 +139,58 @@ globalThis.tailwind.config = {
         'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
         'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
         'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
         'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
         'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
         'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
-        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }]
       },
       transitionDuration: {
         'state-change': '150ms',
         'card-hover': '200ms',
-        'surface-enter': '250ms',
+        'surface-enter': '250ms'
       },
       transitionDelay: {
         'state-change': '0ms',
         'card-hover': '0ms',
-        'surface-enter': '0ms',
+        'surface-enter': '0ms'
       },
       transitionTimingFunction: {
         'state-change': 'ease-out',
         'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
-        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
-      },
-    },
-  },
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)'
+      }
+    }
+  }
 };
 if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
 </head>
+
 <body class="bg-club-white text-ink-text font-body antialiased">
   <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
     <!-- Shared Header -->
     <header class="sticky top-0 z-50 bg-club-white border-b border-light-outline-variant shadow-sm">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-20">
-          <a href="index.html" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-md">
-            <div class="w-10 h-10 rounded-md bg-light-blue border border-light-outline-variant flex items-center justify-center text-dark-blue shrink-0">
-              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                </svg><img src="logo.webp" alt="logo">
-              
+          <a href="/" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-md">
+            <div class="w-10 h-10 rounded-md bg-light-blue border border-light-outline-variant flex items-center justify-center text-dark-blue shrink-0 overflow-hidden">
+              <img src="logo.webp" alt="Kanti Student Club logo" class="w-full h-full object-contain">
             </div>
             <div class="flex flex-col">
               <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-blue leading-none">Kanti Student Club</span>
@@ -143,7 +199,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </a>
 
           <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-1">
-            <a href="index.html" aria-current="page" class="px-4 py-2 rounded-full bg-light-blue text-dark-blue font-label text-label-md transition-colors duration-state-change">Home</a>
+            <a href="/" aria-current="page" class="px-4 py-2 rounded-full bg-light-blue text-dark-blue font-label text-label-md transition-colors duration-state-change">Home</a>
             <a href="AboutUs.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">About Us</a>
             <a href="ProgramsEvents.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">Programs &amp; Events</a>
             <a href="BoardMembers.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">Board Members / Teachers</a>
@@ -174,27 +230,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                       <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
                       <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mangsir 28, 2083 B.S.</span>
                     </div>
-                    <h3 class="font-title text-title-md text-dark-blue leading-snug">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h3>
-                    <p class="font-body text-body-sm text-ink-text mt-1 leading-relaxed text-pretty">An interschool programme by Kanti Students Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.</p>
+                    <h3 class="font-title text-title-md text-dark-blue leading-snug">Youth's Problem Solving &amp; Innovation Challenge – 2083</h3>
+                    <p class="font-body text-body-sm text-ink-text mt-1 leading-relaxed text-pretty">An interschool programme by Kanti Student Club where teams of 1–3 students identify real-world problems in Nepal's systems and present practical, research-based solutions.</p>
                   </a>
-
-                  <!-- <a href="Notices.html" class="block p-4 hover:bg-light-blue/60 transition-colors duration-state-change">
-                    <div class="flex items-center justify-between gap-2 mb-1.5">
-                      <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
-                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 19, 2026</span>
-                    </div>
-                    <h3 class="font-title text-title-md text-dark-blue leading-snug">Winter Book Drive &amp; Cleanup</h3>
-                    <p class="font-body text-body-sm text-ink-text mt-1 leading-relaxed text-pretty">Collect and sort donated textbooks and storybooks for community outreach at Campus Courtyard.</p>
-                  </a> -->
-
-                  <!-- <a href="Notices.html" class="block p-4 hover:bg-light-blue/60 transition-colors duration-state-change">
-                    <div class="flex items-center justify-between gap-2 mb-1.5">
-                      <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
-                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Jan 09, 2027</span>
-                    </div>
-                    <h3 class="font-title text-title-md text-dark-blue leading-snug">Youth Leadership &amp; Speaking Summit</h3>
-                    <p class="font-body text-body-sm text-ink-text mt-1 leading-relaxed text-pretty">Interactive panels and debate clinics led by alumni mentors and senior representatives in Seminar Hall B.</p>
-                  </a> -->
                 </div>
 
                 <div class="px-4 py-3 bg-light-blue/50 border-t border-light-outline-variant flex items-center justify-between">
@@ -206,14 +244,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </div>
 
-            <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-blue text-dark-blue hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue">
+            <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-blue text-dark-blue hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue">
               <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
             </button>
           </div>
         </div>
 
         <nav id="mobile-menu" aria-label="Mobile Navigation" class="hidden lg:hidden pb-4 pt-2 border-t border-light-outline-variant flex flex-col gap-1">
-          <a href="index.html" aria-current="page" class="px-4 py-2.5 rounded-md bg-light-blue text-dark-blue font-label text-label-md">Home</a>
+          <a href="/" aria-current="page" class="px-4 py-2.5 rounded-md bg-light-blue text-dark-blue font-label text-label-md">Home</a>
           <a href="AboutUs.html" class="px-4 py-2.5 rounded-md text-ink-text hover:bg-light-blue font-label text-label-md">About Us</a>
           <a href="ProgramsEvents.html" class="px-4 py-2.5 rounded-md text-ink-text hover:bg-light-blue font-label text-label-md">Programs &amp; Events</a>
           <a href="BoardMembers.html" class="px-4 py-2.5 rounded-md text-ink-text hover:bg-light-blue font-label text-label-md">Board Members / Teachers</a>
@@ -229,81 +267,30 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div class="lg:col-span-6 flex flex-col gap-6">
-              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-blue text-balance">Welcome to Kanti Student Club</h1>
-
-              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-ink-text max-w-prose text-pretty">हामी सँगै सिक्छौँ, नेतृत्व गर्छौँ, अगाडि बढ्छौँ र सकारात्मक परिवर्तन ल्याउँछौँ।</p>
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-blue text-balance">Welcome to Kanti Student Club</h1>
+              <p class="font-body text-body-lg text-ink-text max-w-prose text-pretty">Kanti Student Club is a student-led club based at Kanti Secondary School in Butwal, Nepal. We bring students together through learning, leadership, school programs, events and community initiatives.</p>
+              <p class="font-body text-body-lg text-ink-text max-w-prose text-pretty">हामी सँगै सिक्छौँ, नेतृत्व गर्छौँ, अगाडि बढ्छौँ र सकारात्मक परिवर्तन ल्याउँछौँ।</p>
 
               <div class="flex flex-wrap items-center gap-4 pt-2">
-                <a href="AboutUs.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3.5 shadow-sm hover:bg-dark-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue focus-visible:ring-offset-2 transition-colors duration-state-change">
-                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Our Club</span>
+                <a href="AboutUs.html" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3.5 shadow-sm hover:bg-dark-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue focus-visible:ring-offset-2 transition-colors duration-state-change">
+                  <span class="font-label text-label-lg">Explore Our Club</span>
                   <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
                 </a>
-
-                <a href="ProgramsEvents.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full bg-club-white text-light-primary border border-light-outline-variant px-6 py-3.5 shadow-sm hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue focus-visible:ring-offset-2 transition-colors duration-state-change">
+                <a href="ProgramsEvents.html" class="inline-flex items-center justify-center gap-2 rounded-full bg-club-white text-light-primary border border-light-outline-variant px-6 py-3.5 shadow-sm hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue focus-visible:ring-offset-2 transition-colors duration-state-change">
                   <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
-                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Upcoming Events</span>
+                  <span class="font-label text-label-lg">Upcoming Events</span>
                 </a>
               </div>
             </div>
 
             <div class="lg:col-span-6">
               <div class="bg-club-white p-3 rounded-xl border border-light-outline-variant shadow-md">
-                <img src="home.jpeg" alt="Kanti Student Club members collaborating around a campus table" class="w-full h-72 sm:h-80 lg:h-96 object-cover rounded-lg">
+                <img src="home.jpeg" alt="Kanti Student Club members collaborating at Kanti Secondary School" class="w-full h-72 sm:h-80 lg:h-96 object-cover rounded-lg" loading="eager" fetchpriority="high">
               </div>
             </div>
           </div>
         </div>
       </section>
-
-      <!-- Club Achievements -->
-      <!-- <section class="bg-club-white py-12 md:py-16 border-b border-light-outline-variant">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-            <div>
-              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-blue">Club Achievements</h2>
-              <p class="font-body text-body-md text-light-on-surface-variant mt-1 text-pretty">Milestones built by student collaboration across academics, service, and campus life.</p>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
-            <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col gap-2 h-full">
-              <div class="w-10 h-10 rounded-md bg-club-white border border-light-outline-variant flex items-center justify-center text-primary-blue mb-1">
-                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">groups</span>
-              </div>
-              <span class="font-display text-headline-lg text-dark-blue tabular-nums">340+</span>
-              <h3 class="font-title text-title-md text-dark-blue">Active Student Members</h3>
-              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Students participating across academic, creative, and outreach wings.</p>
-            </article>
-
-            <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col gap-2 h-full">
-              <div class="w-10 h-10 rounded-md bg-club-white border border-light-outline-variant flex items-center justify-center text-primary-blue mb-1">
-                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">event_available</span>
-              </div>
-              <span class="font-display text-headline-lg text-dark-blue tabular-nums">28</span>
-              <h3 class="font-title text-title-md text-dark-blue">Campus Programs Hosted</h3>
-              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Workshops, expos, cultural festivals, and peer mentoring sessions.</p>
-            </article>
-
-            <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col gap-2 h-full">
-              <div class="w-10 h-10 rounded-md bg-club-white border border-light-outline-variant flex items-center justify-center text-primary-blue mb-1">
-                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">volunteer_activism</span>
-              </div>
-              <span class="font-display text-headline-lg text-dark-blue tabular-nums">1,250+</span>
-              <h3 class="font-title text-title-md text-dark-blue">Community Service Hours</h3>
-              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Book drives, campus cleanups, and neighborhood literacy support.</p>
-            </article>
-
-            <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col gap-2 h-full">
-              <div class="w-10 h-10 rounded-md bg-club-white border border-light-outline-variant flex items-center justify-center text-primary-blue mb-1">
-                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">emoji_events</span>
-              </div>
-              <span class="font-display text-headline-lg text-dark-blue tabular-nums">12</span>
-              <h3 class="font-title text-title-md text-dark-blue">Inter-College Awards</h3>
-              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Recognized regionally for student leadership and civic innovation.</p>
-            </article>
-          </div>
-        </div>
-      </section> -->
 
       <!-- Featured Programs & Events -->
       <section class="bg-light-blue py-14 md:py-20 border-b border-light-outline-variant">
@@ -311,7 +298,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
               <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-blue">Featured Programs &amp; Events</h2>
-              <!-- <p class="font-body text-body-md text-light-on-surface-variant mt-1 text-pretty">Join upcoming workshops, competitions, and community drives open to all students.</p> -->
             </div>
             <a href="ProgramsEvents.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-dark-blue hover:text-primary-blue shrink-0">
               <span>View All Events</span>
@@ -320,20 +306,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:shadow-md">
+            <article class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:shadow-md">
               <div>
-                <img src="teachersday.png" alt="Students showcasing projects at the Annual Innovation and Science Expo" class="w-full h-48 object-cover">
+                <img src="teachersday.png" alt="Kanti Student Club's Teachers' Day appreciation activity" class="w-full h-48 object-cover" loading="lazy">
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-center justify-between gap-2">
-                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center rounded-full bg-success-container text-on-success-container px-3 py-1 font-label text-label-md">Completed</span>
-                    <!-- <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 12, 2026</span> -->
+                    <span class="inline-flex items-center rounded-full bg-success-container text-on-success-container px-3 py-1 font-label text-label-md">Completed</span>
                   </div>
-                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-blue">A Token of Appreciation on Teacher&#39;s Day</h3>
-                  <p data-design-text-token="body-md" class="font-body text-body-md text-ink-text text-pretty">On the occasion of Teachers&#39; Day, Kanti Student Club gifted pens and markers to our respected teachers as a small token of love, gratitude, and appreciation for their dedication and guidance  Teachers play an invaluable role in shaping our future, and this small gesture is our way of expressing heartfelt gratitude for their endless support, knowledge, and inspiration. Happy Teachers&#39; Day to all our respected teachers!</p>
+                  <h3 class="font-title text-title-lg text-dark-blue">A Token of Appreciation on Teachers' Day</h3>
+                  <p class="font-body text-body-md text-ink-text text-pretty">On the occasion of Teachers' Day, Kanti Student Club gifted pens and markers to our respected teachers as a small token of love, gratitude and appreciation for their dedication and guidance. This gesture expresses our heartfelt gratitude for their support, knowledge and inspiration.</p>
                 </div>
               </div>
               <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between">
-                <!-- <span class="font-body text-body-sm text-light-on-surface-variant">Main Auditorium</span> -->
                 <a href="ProgramsEvents.html" class="inline-flex items-center gap-1 font-label text-label-md text-light-primary hover:text-primary-blue">
                   <span>Explore Event</span>
                   <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
@@ -341,47 +325,24 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </footer>
             </article>
 
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:shadow-md">
+            <article class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:shadow-md">
               <div>
-                <img src="bhotekhoshi.jpg" alt="Student volunteers sorting books for the Winter Community Drive" class="w-full h-48 object-cover">
+                <img src="bhotekhoshi.jpg" alt="Kanti Student Club members observing a moment of silence for the Bhote Koshi flood victims" class="w-full h-48 object-cover" loading="lazy">
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-center justify-between gap-2">
-                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center rounded-full bg-success-container text-on-success-container px-3 py-1 font-label text-label-md">Completed</span>
-                    <!-- <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 19, 2026</span> -->
+                    <span class="inline-flex items-center rounded-full bg-success-container text-on-success-container px-3 py-1 font-label text-label-md">Completed</span>
                   </div>
-                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-blue">Standing Together for Bhote Koshi</h3>
-                  <p data-design-text-token="body-md" class="font-body text-body-md text-ink-text text-pretty">The Kanti Student Club observed a one-minute silence to honour those who lost their lives in the devastating Bhote Koshi flood. We stand together in solidarity with the affected families and communities, expressing our heartfelt support, condolences, and prayers during this difficult time.</p>
+                  <h3 class="font-title text-title-lg text-dark-blue">Standing Together for Bhote Koshi</h3>
+                  <p class="font-body text-body-md text-ink-text text-pretty">Kanti Student Club observed a one-minute silence to honour those who lost their lives in the Bhote Koshi flood. We stand together in solidarity with the affected families and communities, expressing our heartfelt support and condolences.</p>
                 </div>
               </div>
               <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between">
-                <!-- <span class="font-body text-body-sm text-light-on-surface-variant">Campus Courtyard</span> -->
                 <a href="ProgramsEvents.html" class="inline-flex items-center gap-1 font-label text-label-md text-light-primary hover:text-primary-blue">
                   <span>Explore Event</span>
                   <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
                 </a>
               </footer>
             </article>
-
-            <!-- <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:shadow-md">
-              <div>
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCq54spdiQ7p9Od_ws6imIrZAgtIIAlRKupI_uBnF3BKh1WjMILOQPGXewZL_VHH7UlQEutxsMftceN7j-H5BeckSQNbbZQ0Z-Un6PYB0xNqKiF-L32o1uh-PvRxpHR7X69CVlqLk1d4mMIzmiOwGKj-qm_4zjRGRiX6WPKykq41C5HHZefuQEgv3kO70H12HhUyce3hecuLz_c0mZhdKG8tT_axOQ9Nn2iwSeOJgJLAYP7xqvsYFtsbuPVa8W1_E9B" alt="Student speaker at the Youth Leadership Summit" class="w-full h-48 object-cover">
-                <div class="p-6 flex flex-col gap-3">
-                  <div class="flex items-center justify-between gap-2">
-                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-3 py-1 font-label text-label-md">Upcoming</span>
-                    <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Jan 09, 2027</span>
-                  </div>
-                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-blue">Youth Leadership &amp; Speaking Summit</h3>
-                  <p data-design-text-token="body-md" class="font-body text-body-md text-ink-text text-pretty">Interactive panels and debate clinics led by alumni mentors and senior student representatives.</p>
-                </div>
-              </div>
-              <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between">
-                <span class="font-body text-body-sm text-light-on-surface-variant">Seminar Hall B</span>
-                <a href="ProgramsEvents.html" class="inline-flex items-center gap-1 font-label text-label-md text-light-primary hover:text-primary-blue">
-                  <span>Explore Event</span>
-                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                </a>
-              </footer>
-            </article> -->
           </div>
         </div>
       </section>
@@ -389,30 +350,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Club Videos -->
       <section class="bg-club-white py-14 md:py-20 border-b border-light-outline-variant">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
-            <div>
-              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-blue">Club Videos</h2>
-              <!-- <p class="font-body text-body-md text-light-on-surface-variant mt-1 text-pretty">Watch highlights from our student activities, celebrations, and campus moments.</p> -->
-            </div>
+          <div class="mb-10">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-blue">Club Videos</h2>
           </div>
-
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
             <article class="bg-light-blue rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full">
               <div>
-                <video autoplay loop muted playsinline preload="metadata" poster="../../images/event_tech_expo.jpg" class="w-full h-48 object-cover bg-dark-blue">
-
-    
+                <video autoplay loop muted playsinline preload="metadata" class="w-full h-48 object-cover bg-dark-blue" aria-label="Kanti Student Club introduction video">
                   <source src="kanti_student_club_intro_7_seconds_h264.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
                 <div class="p-6 flex flex-col gap-2">
-                  <div class="flex items-center justify-between gap-2">
-                    <!-- <span class="inline-flex items-center gap-1 rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md"> -->
-                      <!-- <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">play_circle</span>
-                      <span>Event Highlight</span> -->
-                    
-                    <!-- <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">0.07</span> -->
-                  </div>
                   <h3 class="font-title text-title-lg text-dark-blue mt-1">Kanti Student Club</h3>
                   <p class="font-body text-body-md text-ink-text text-pretty">Together, We Learn. Together, We Grow. Together, We Make a Difference.</p>
                 </div>
@@ -421,43 +369,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <article class="bg-light-blue rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full">
               <div>
-                <video controls preload="metadata" poster="../../images/event_community_drive.jpg" class="w-full h-48 object-cover bg-dark-blue">
+                <video controls preload="metadata" class="w-full h-48 object-cover bg-dark-blue" aria-label="Kanti Student Club student teamwork and outreach video">
                   <source src="video2.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
                 <div class="p-6 flex flex-col gap-2">
-                  <div class="flex items-center justify-between gap-2">
-                    <!-- <span class="inline-flex items-center gap-1 rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md"> -->
-                      <!-- <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">play_circle</span>
-                      <span>Campus Activity</span> -->
-                    
-                    <!-- <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">1:20</span> -->
-                  </div>
                   <h3 class="font-title text-title-lg text-dark-blue mt-1">Student Teamwork &amp; Outreach</h3>
                   <p class="font-body text-body-md text-ink-text text-pretty">Behind-the-scenes look at how club members plan and lead campus initiatives.</p>
                 </div>
               </div>
             </article>
-
-            <!-- <article class="bg-light-blue rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full">
-              <div>
-                <video controls preload="metadata" poster="../../images/event_cultural_fest.jpg" class="w-full h-48 object-cover bg-dark-blue">
-                  <source src="video3.mp4" type="video/mp4">
-                  Your browser does not support the video tag.
-                </video>
-                <div class="p-6 flex flex-col gap-2">
-                  <div class="flex items-center justify-between gap-2">
-                    <span class="inline-flex items-center gap-1 rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">
-                      <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">play_circle</span>
-                      <span>Cultural Moment</span>
-                    </span>
-                    <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2:00</span>
-                  </div>
-                  <h3 class="font-title text-title-lg text-dark-blue mt-1">Cultural &amp; Talent Showcase</h3>
-                  <p class="font-body text-body-md text-ink-text text-pretty">Student performances, music, and creative showcases from our school events.</p>
-                </div>
-              </div>
-            </article> -->
           </div>
         </div>
       </section>
@@ -468,7 +389,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
               <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-blue">Latest Notices</h2>
-              <p class="font-body text-body-md text-light-on-surface-variant mt-1 text-pretty">Get updates about club announcements, meeting dates, and registration deadlines..</p>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-1 text-pretty">Get updates about Kanti Student Club announcements, meeting dates and registration deadlines.</p>
             </div>
             <a href="Notices.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-dark-blue hover:text-primary-blue shrink-0">
               <span>View Notice Board</span>
@@ -480,47 +401,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <article class="bg-light-blue rounded-lg border border-primary-blue shadow-sm p-6 flex flex-col justify-between gap-4 h-full">
               <div class="flex flex-col gap-3">
                 <div class="flex items-center justify-between gap-2">
-                  <span class="inline-flex items-center rounded-full bg-warning-container text-on-warning-container px-3 py-1 font-label text-label-md"> Notice</span>
+                  <span class="inline-flex items-center rounded-full bg-warning-container text-on-warning-container px-3 py-1 font-label text-label-md">Notice</span>
                   <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mangsir 28, 2083 B.S.</span>
                 </div>
-                <h3 class="font-title text-title-lg text-dark-blue">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h3>
-                <p class="font-body text-body-md text-ink-text text-pretty">An interschool programme by Kanti Students Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.</p>
+                <h3 class="font-title text-title-lg text-dark-blue">Youth's Problem Solving &amp; Innovation Challenge – 2083</h3>
+                <p class="font-body text-body-md text-ink-text text-pretty">An interschool programme by Kanti Student Club where teams of 1–3 students identify real-world problems in Nepal's systems and present practical, research-based solutions.</p>
               </div>
               <a href="Notices.html" class="inline-flex items-center gap-1 font-label text-label-md text-dark-blue hover:text-primary-blue self-start">
                 <span>Read More</span>
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
               </a>
             </article>
-
-            <!-- <article class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm p-6 flex flex-col justify-between gap-4 h-full">
-              <div class="flex flex-col gap-3">
-                <div class="flex items-center justify-between gap-2">
-                  <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-3 py-1 font-label text-label-md">Meeting Notice</span>
-                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Nov 24, 2026</span>
-                </div>
-                <h3 class="font-title text-title-lg text-dark-blue">Monthly General Body Meeting — December Agenda</h3>
-                <p class="font-body text-body-md text-ink-text text-pretty">All club members are invited to Room 204 on Dec 2 at 3:30 PM to finalize winter outreach committees.</p>
-              </div>
-              <a href="Notices.html" class="inline-flex items-center gap-1 font-label text-label-md text-light-primary hover:text-primary-blue self-start">
-                <span>Read More</span>
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-              </a>
-            </article> -->
-
-            <!-- <article class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm p-6 flex flex-col justify-between gap-4 h-full">
-              <div class="flex flex-col gap-3">
-                <div class="flex items-center justify-between gap-2">
-                  <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-3 py-1 font-label text-label-md">Event Announcement</span>
-                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Nov 20, 2026</span>
-                </div>
-                <h3 class="font-title text-title-lg text-dark-blue">Winter Book Drive Collection Bins Now Open</h3>
-                <p class="font-body text-body-md text-ink-text text-pretty">Drop off gently used textbooks, storybooks, and notebooks at the Student Center lobby through Dec 16.</p>
-              </div>
-              <a href="Notices.html" class="inline-flex items-center gap-1 font-label text-label-md text-light-primary hover:text-primary-blue self-start">
-                <span>Read More</span>
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-              </a>
-            </article> -->
           </div>
         </div>
       </section>
@@ -541,38 +432,38 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
             <article class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm p-6 flex flex-col items-center text-center gap-4 h-full">
-              <img src="alija.jpg" alt="Portrait of Aarohi Shrestha, President" class="w-24 h-24 rounded-full object-cover border-2 border-primary-blue">
+              <img src="alija.jpg" alt="Alija Pokharel, President of Kanti Student Club" class="w-24 h-24 rounded-full object-cover border-2 border-primary-blue" loading="lazy">
               <div class="flex flex-col gap-1">
                 <span class="inline-flex self-center rounded-full bg-light-blue text-dark-blue px-3 py-0.5 font-label text-label-md">President</span>
                 <h3 class="font-title text-title-lg text-dark-blue mt-1">Alija Pokharel</h3>
-                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty"> Leads the club, guides all members, and makes important decisions for student-led initiatives.</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Leads the club, guides members and supports student-led initiatives.</p>
               </div>
             </article>
 
             <article class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm p-6 flex flex-col items-center text-center gap-4 h-full">
-              <img src="yugal.jpg" alt="Portrait of Rohan Adhikari, Vice President" class="w-24 h-24 rounded-full object-cover border-2 border-light-outline-variant">
+              <img src="yugal.jpg" alt="Yugal Panthi, Vice President of Kanti Student Club" class="w-24 h-24 rounded-full object-cover border-2 border-light-outline-variant" loading="lazy">
               <div class="flex flex-col gap-1">
                 <span class="inline-flex self-center rounded-full bg-light-blue text-dark-blue px-3 py-0.5 font-label text-label-md">Vice President</span>
                 <h3 class="font-title text-title-lg text-dark-blue mt-1">Yugal Panthi</h3>
-                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Leads the club, guides all members, and makes important decisions for student-led initiatives.</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Supports club leadership and helps coordinate student initiatives.</p>
               </div>
             </article>
 
             <article class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm p-6 flex flex-col items-center text-center gap-4 h-full">
-              <img src="samir.jpg" alt="Portrait of Prakriti Gurung, Secretary" class="w-24 h-24 rounded-full object-cover border-2 border-light-outline-variant">
+              <img src="samir.jpg" alt="Shreedhar Rijal, Vice President of Kanti Student Club" class="w-24 h-24 rounded-full object-cover border-2 border-light-outline-variant" loading="lazy">
               <div class="flex flex-col gap-1">
                 <span class="inline-flex self-center rounded-full bg-light-blue text-dark-blue px-3 py-0.5 font-label text-label-md">Vice President</span>
                 <h3 class="font-title text-title-lg text-dark-blue mt-1">Shreedhar Rijal</h3>
-                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Leads the club, guides all members, and makes important decisions for student-led initiatives.</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Supports club leadership and helps coordinate student initiatives.</p>
               </div>
             </article>
 
             <article class="bg-club-white rounded-lg border border-light-outline-variant shadow-sm p-6 flex flex-col items-center text-center gap-4 h-full">
-              <img src="aayush.jpg" alt="Portrait of Nisha Maharjan, Treasurer" class="w-24 h-24 rounded-full object-cover border-2 border-light-outline-variant">
+              <img src="aayush.jpg" alt="Aayush Neupane, Secretary of Kanti Student Club" class="w-24 h-24 rounded-full object-cover border-2 border-light-outline-variant" loading="lazy">
               <div class="flex flex-col gap-1">
                 <span class="inline-flex self-center rounded-full bg-light-blue text-dark-blue px-3 py-0.5 font-label text-label-md">Secretary</span>
                 <h3 class="font-title text-title-lg text-dark-blue mt-1">Aayush Neupane</h3>
-                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Dedicated to promoting student leadership, creativity, collaboration, and meaningful engagement while playing an active role in organizing programs.</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Helps organize programs and promotes student leadership, creativity and collaboration.</p>
               </div>
             </article>
           </div>
@@ -585,23 +476,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           <div class="flex flex-col gap-4">
-            <a href="index.html" class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-md bg-club-white flex items-center justify-center shrink-0">
-                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  </svg><img src="logo.webp" alt="logo">
-                
+            <a href="/" class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-md bg-club-white flex items-center justify-center shrink-0 overflow-hidden">
+                <img src="logo.webp" alt="Kanti Student Club logo" class="w-full h-full object-contain">
               </div>
               <span class="font-headline text-headline-sm text-club-white">Kanti Student Club</span>
             </a>
-            <p class="font-body text-body-sm text-light-blue text-pretty">
-           Stay connected, share your ideas, participate in activities, and let&#39;s grow together through teamwork, creativity, and leadership.
-            </p>
+            <p class="font-body text-body-sm text-light-blue text-pretty">Stay connected, share your ideas, participate in activities, and grow together through teamwork, creativity and leadership.</p>
           </div>
 
           <div>
             <h3 class="font-title text-title-md text-club-white mb-4">Quick Links</h3>
             <ul class="flex flex-col gap-2.5 font-body text-body-sm text-light-blue">
-              <li><a href="index.html" class="hover:text-primary-blue transition-colors">Home</a></li>
+              <li><a href="/" class="hover:text-primary-blue transition-colors">Home</a></li>
               <li><a href="AboutUs.html" class="hover:text-primary-blue transition-colors">About Us</a></li>
               <li><a href="ProgramsEvents.html" class="hover:text-primary-blue transition-colors">Programs &amp; Events</a></li>
               <li><a href="BoardMembers.html" class="hover:text-primary-blue transition-colors">Board Members / Teachers</a></li>
@@ -615,15 +502,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <ul class="flex flex-col gap-3 font-body text-body-sm text-light-blue">
               <li class="flex items-start gap-2.5">
                 <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">location_on</span>
-                <span>Kanti Secondary School,Butwal-04,Rupandehi</span>
+                <span>Kanti Secondary School, Butwal-04, Rupandehi, Nepal</span>
               </li>
               <li class="flex items-start gap-2.5">
                 <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">mail</span>
                 <a href="mailto:kantistudentclub0503@gmail.com" class="hover:text-primary-blue transition-colors">kantistudentclub0503@gmail.com</a>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <!-- <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">schedule</span>
-                <span>Sun – Fri, 10:00 AM – 4:00 PM</span> -->
               </li>
             </ul>
           </div>
@@ -649,13 +532,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <div class="mt-10 pt-6 border-t border-primary-blue/30 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-body-sm text-light-blue">
           <p>© 2026 Kanti Student Club. All rights reserved.</p>
-          <p>Together we learn, lead, grow, and make a difference.</p>
+          <p>Together we learn, lead, grow and make a difference.</p>
         </div>
       </div>
     </footer>
   </div>
 
-  <!-- Photo-Only Lightbox (isolated photo zoom) -->
+  <!-- Photo-Only Lightbox -->
   <div id="photo-lightbox" class="hidden fixed inset-0 z-[60] bg-dark-blue/90 flex items-center justify-center p-4 overflow-hidden touch-none" role="dialog" aria-modal="true" aria-label="Photo preview">
     <div class="fixed top-4 right-4 z-[60] flex items-center gap-2">
       <button id="lightbox-zoom-out" type="button" aria-label="Zoom out photo" class="w-10 h-10 rounded-full bg-club-white text-dark-blue shadow-md flex items-center justify-center hover:bg-light-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors">
@@ -670,11 +553,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </button>
     </div>
     <div class="w-full h-full flex items-center justify-center overflow-hidden">
-      <img id="lightbox-img" src alt class="max-w-full max-h-[751px] object-contain rounded-lg shadow-xl transition-transform duration-state-change origin-center select-none" data-stitch-vh="max-h-[751px]===max-h-[85vh]">
+      <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[751px] object-contain rounded-lg shadow-xl transition-transform duration-state-change origin-center select-none">
     </div>
   </div>
 
-  <!-- Highlight Upcoming Event Popup Box -->
+  <!-- Highlight Upcoming Event Popup -->
   <div id="welcome-event-modal" class="hidden fixed inset-0 z-50 bg-dark-blue/60 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="welcome-event-title">
     <div class="w-full max-w-sm bg-club-white rounded-xl border border-primary-blue/40 shadow-xl overflow-hidden">
       <div class="px-5 py-3.5 bg-light-blue border-b border-light-outline-variant flex items-center justify-between gap-3">
@@ -687,18 +570,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </button>
       </div>
 
-      <img src="banner.png" alt="Students collaborating on the Youth&#39;s Problem Solving &amp; Innovation Challenge" class="w-full h-40 object-cover border-b border-light-outline-variant" data-stitch-original-src="bd564e0b8d96ee53===../images/innovation_challenge_popup.jpg">
+      <img src="banner.png" alt="Students collaborating on the Youth's Problem Solving and Innovation Challenge" class="w-full h-40 object-cover border-b border-light-outline-variant" loading="lazy">
 
       <div class="p-5 flex flex-col gap-3">
         <div class="flex items-center justify-between gap-2">
           <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
           <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mangsir 28, 2083 B.S.</span>
         </div>
-        <h2 id="welcome-event-title" class="font-headline text-headline-sm text-dark-blue leading-snug text-balance">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h2>
-        <p class="font-body text-body-sm text-ink-text leading-relaxed text-pretty">
-          An interschool programme by Kanti Students Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.
-        </p>
-
+        <h2 id="welcome-event-title" class="font-headline text-headline-sm text-dark-blue leading-snug text-balance">Youth's Problem Solving &amp; Innovation Challenge – 2083</h2>
+        <p class="font-body text-body-sm text-ink-text leading-relaxed text-pretty">An interschool programme by Kanti Student Club where teams of 1–3 students identify real-world problems in Nepal's systems and present practical, research-based solutions.</p>
         <div class="pt-3 mt-1 border-t border-light-outline-variant flex items-center justify-between gap-3">
           <a href="Notices.html" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-label text-label-md hover:bg-dark-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors duration-state-change">
             <span>View Notice</span>
@@ -712,6 +592,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <script>
     const welcomeModal = document.getElementById('welcome-event-modal');
     const welcomeCloseBtn = document.getElementById('welcome-event-close');
+
     if (welcomeModal) {
       let alreadySeen = false;
       try {
@@ -731,14 +612,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           sessionStorage.setItem('kanti_welcome_seen', '1');
         } catch (e) {}
       };
-      if (welcomeCloseBtn) {
-        welcomeCloseBtn.addEventListener('click', closeWelcomeModal);
-      }
+
+      if (welcomeCloseBtn) welcomeCloseBtn.addEventListener('click', closeWelcomeModal);
+
       welcomeModal.addEventListener('click', (e) => {
-        if (e.target === welcomeModal) {
-          closeWelcomeModal();
-        }
+        if (e.target === welcomeModal) closeWelcomeModal();
       });
+
       document.addEventListener('keydown', (e) => {
         const lightboxEl = document.getElementById('photo-lightbox');
         if (e.key === 'Escape' && !welcomeModal.classList.contains('hidden') && (!lightboxEl || lightboxEl.classList.contains('hidden'))) {
@@ -775,15 +655,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       notificationBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        if (notificationDot) {
-          notificationDot.classList.add('hidden');
-        }
+        if (notificationDot) notificationDot.classList.add('hidden');
         try {
           localStorage.setItem('kanti_notif_read', '1');
         } catch (e) {}
+
         const isHidden = notificationPanel.classList.contains('hidden');
         notificationPanel.classList.toggle('hidden');
         notificationBtn.setAttribute('aria-expanded', String(isHidden));
+
         if (isHidden && mobileMenu && menuBtn && !mobileMenu.classList.contains('hidden')) {
           mobileMenu.classList.add('hidden');
           menuBtn.setAttribute('aria-expanded', 'false');
@@ -816,9 +696,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     const applyPhotoScale = () => {
       if (!lightboxImg) return;
       lightboxImg.style.transform = `scale(${photoScale})`;
-      if (zoomResetBtn) {
-        zoomResetBtn.textContent = `${Math.round(photoScale * 100)}%`;
-      }
+      if (zoomResetBtn) zoomResetBtn.textContent = `${Math.round(photoScale * 100)}%`;
     };
 
     if (lightbox && lightboxImg) {
@@ -850,6 +728,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           applyPhotoScale();
         });
       }
+
       if (zoomOutBtn) {
         zoomOutBtn.addEventListener('click', (e) => {
           e.stopPropagation();
@@ -857,6 +736,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           applyPhotoScale();
         });
       }
+
       if (zoomResetBtn) {
         zoomResetBtn.addEventListener('click', (e) => {
           e.stopPropagation();
@@ -879,26 +759,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       }, { passive: false });
 
       lightbox.addEventListener('touchmove', (e) => {
-        if (e.touches && e.touches.length > 1) {
-          e.preventDefault();
-        }
+        if (e.touches && e.touches.length > 1) e.preventDefault();
       }, { passive: false });
 
-      if (lightboxClose) {
-        lightboxClose.addEventListener('click', closeLightbox);
-      }
+      if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+
       lightbox.addEventListener('click', (e) => {
-        if (e.target !== lightboxImg) {
-          closeLightbox();
-        }
+        if (e.target !== lightboxImg) closeLightbox();
       });
+
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) {
-          closeLightbox();
-        }
+        if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) closeLightbox();
       });
     }
   </script>
-
-
-</body></html>
+</body>
+</html>
