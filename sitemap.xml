@@ -1,6 +1,32 @@
 
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
     <url>
         <loc>https://kanti-student-club2-1.onrender.com/</loc>
     </url>
+
+    <url>
+        <loc>https://kanti-student-club2-1.onrender.com/AboutUs.html</loc>
+    </url>
+
+    <url>
+        <loc>https://kanti-student-club2-1.onrender.com/ProgramsEvents.html</loc>
+    </url>
+
+    <url>
+        <loc>https://kanti-student-club2-1.onrender.com/BoardMembers.html</loc>
+    </url>
+
+    <url>
+        <loc>https://kanti-student-club2-1.onrender.com/Notices.html</loc>
+    </url>
+
+    <url>
+        <loc>https://kanti-student-club2-1.onrender.com/ContactUs.html</loc>
+    </url>
+
 </urlset>
+git add sitemap.xml
+git commit -m "Update sitemap with all website pages"
+git push origin main
