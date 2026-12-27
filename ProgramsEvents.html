@@ -157,12 +157,12 @@ globalThis.tailwind.config = {
         'page-margin': '24px',
       },
       fontFamily: {
-        'display': ['"Afacad Flux"', 'sans-serif'],
-        'headline': ['"Afacad Flux"', 'sans-serif'],
-        'title': ['"Instrument Sans"', 'sans-serif'],
-        'body': ['"Instrument Sans"', 'sans-serif'],
-        'label': ['"Instrument Sans"', 'sans-serif'],
-        'mono': ['"Source Code Pro"', 'monospace'],
+        'display': ['Arial', 'Helvetica', 'sans-serif'],
+        'headline': ['Arial', 'Helvetica', 'sans-serif'],
+        'title': ['Arial', 'Helvetica', 'sans-serif'],
+        'body': ['Arial', 'Helvetica', 'sans-serif'],
+        'label': ['Arial', 'Helvetica', 'sans-serif'],
+        'mono': ['Arial', 'Helvetica', 'sans-serif'],
       },
       fontSize: {
         'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.75px', fontWeight: '700' }],
@@ -201,9 +201,8 @@ globalThis.tailwind.config = {
 };
 if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
-  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <style>html, body { font-family: Arial, Helvetica, sans-serif; } .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
 </head>
 <body class="bg-club-white text-ink-text font-body antialiased overflow-x-hidden">
   <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
@@ -237,7 +236,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="relative" id="notification-wrapper">
               <button id="notification-btn" type="button" aria-label="Upcoming programs notifications" aria-expanded="false" aria-controls="notification-panel" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-blue text-dark-blue hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors duration-state-change">
                 <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
-                <span id="notification-dot" aria-label="Unread notifications" class="absolute top-1.5 right-1.5 w-2.5 h-2.5 rounded-full bg-light-error ring-2 ring-club-white"></span>
               </button>
 
               <div id="notification-panel" role="region" aria-label="Upcoming Programs Notifications" class="hidden fixed right-4 top-[5.25rem] w-[calc(100vw-2rem)] max-w-xs sm:absolute sm:right-0 sm:top-full sm:mt-2 sm:w-96 sm:max-w-none bg-club-white rounded-xl border border-primary-blue/40 shadow-xl z-50 overflow-hidden">
@@ -246,18 +244,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                     <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">campaign</span>
                     <h2 class="font-title text-title-md text-dark-blue truncate">Upcoming Programs</h2>
                   </div>
-                  <span class="inline-flex items-center rounded-full bg-club-white border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm text-dark-blue shrink-0">1 Upcoming</span>
+                  <span class="inline-flex items-center rounded-full bg-club-white border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm text-dark-blue shrink-0">0 Upcoming</span>
                 </div>
 
                 <div class="divide-y divide-light-outline-variant max-h-[530px] overflow-y-auto" data-stitch-vh="max-h-[530px]===max-h-[60vh]">
-                  <a href="Notices.html" class="block p-4 hover:bg-light-blue/60 transition-colors duration-state-change">
-                    <div class="flex items-center justify-between gap-2 mb-1.5">
-                      <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm">Upcoming</span>
-                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mangsir 28, 2083 B.S.</span>
-                    </div>
-                    <h3 class="font-title text-title-md text-dark-blue leading-snug">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h3>
-                    <p class="font-body text-body-sm text-ink-text mt-1 leading-relaxed text-pretty">An interschool programme by Kanti Student Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.</p>
-                  </a>
+                  <div class="p-6 text-center font-body text-body-sm text-light-on-surface-variant">No new notifications.</div>
                 </div>
 
                 <div class="px-4 py-3 bg-light-blue/50 border-t border-light-outline-variant flex items-center justify-between">
@@ -287,41 +278,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </header>
 
     <main class="flex-1">
-      <!-- Page Header & Featured Upcoming Event -->
+      <!-- Page Header -->
       <section class="bg-light-blue py-12 md:py-16 border-b border-light-outline-variant">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="max-w-2xl mb-8">
+          <div class="max-w-2xl">
             <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-blue">Kanti Student Club Programs &amp; Events</h1>
             <p class="font-body text-body-lg text-ink-text mt-2 text-pretty">Find out about upcoming workshops, competitions, community programs and photos, videos of our past club activities.</p>
           </div>
-
-          <!-- Featured Event -->
-          <article class="bg-club-white rounded-xl border-2 border-primary-blue shadow-md p-6 md:p-8 flex flex-col justify-between gap-5">
-            <div class="flex flex-col gap-3">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="inline-flex items-center gap-1 rounded-full bg-warning-container text-on-warning-container px-3 py-1 font-label text-label-md">
-                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">campaign</span>
-                  <span>Upcoming New</span>
-                </span>
-                <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-3 py-1 font-label text-label-md">Interschool Programme</span>
-                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mangsir 28, 2083 B.S.</span>
-              </div>
-              <h2 class="font-headline text-headline-lg-mobile md:text-headline-md text-dark-blue">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h2>
-              <p class="font-body text-body-md text-ink-text text-pretty">
-                An interschool programme by Kanti Student Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.
-              </p>
-              <p class="font-body text-body-md text-ink-text text-pretty">
-                Theme: Identifying Problems, Analysing Systems and Developing Practical Solutions for Nepal. Participants will present their findings through compulsory PowerPoint presentations at Kanti Secondary School.
-              </p>
-            </div>
-            <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
-              <span class="font-label text-label-md text-dark-blue">Organised by Kanti Student Club</span>
-              <a href="Notices.html" class="inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-2.5 font-label text-label-md hover:bg-dark-blue transition-colors">
-                <span>View Full Notice</span>
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-              </a>
-            </div>
-          </article>
         </div>
       </section>
 
@@ -347,25 +310,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="mb-14">
             <h2 class="font-headline text-headline-md text-dark-blue mb-6"> Featured Events</h2>
             <div id="events-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
-              <!-- Upcoming Event -->
-              <article class="event-card bg-club-white rounded-lg border border-primary-blue shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover hover:-translate-y-0.5 hover:shadow-md" data-status="upcoming" data-search="youth problem solving innovation challenge 2083 mangsir kanti secondary school nepal interschool">
-                <div class="p-6 flex flex-col gap-3">
-                  <div class="flex flex-wrap items-center gap-2">
-                    <span class="inline-flex items-center rounded-full bg-light-blue text-dark-blue border border-light-outline-variant px-3 py-0.5 font-label text-label-md">Upcoming</span>
-                    <span class="inline-flex items-center rounded-full bg-warning-container text-on-warning-container px-3 py-0.5 font-label text-label-md">New Notice</span>
-                  </div>
-                  <h3 class="font-title text-title-lg text-dark-blue">Youth&#39;s Problem Solving &amp; Innovation Challenge – 2083</h3>
-                  <div class="flex flex-col gap-1 font-body text-body-sm text-light-on-surface-variant">
-                    <span class="flex items-center gap-1.5 tabular-nums"><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">calendar_month</span>Mangsir 28, 2083 B.S.</span>
-                    <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">location_on</span>Kanti Secondary School</span>
-                  </div>
-                  <p class="font-body text-body-md text-ink-text text-pretty">An interschool programme by Kanti Student Club where teams of 1–3 students identify real-world problems in Nepal&#39;s systems and present practical, research-based solutions.</p>
-                </div>
-                <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between">
-                  <span class="font-label text-label-md text-dark-blue">Interschool Programme</span>
-                  <a href="Notices.html" class="font-label text-label-md text-light-primary hover:text-primary-blue">View Notice →</a>
-                </footer>
-              </article>
 
               <!-- Event 1 -->
               <article class="event-card bg-club-white rounded-lg border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between h-full transition-transform duration-card-hover hover:-translate-y-0.5 hover:shadow-md" data-status="completed" data-search="token of appreciation teachers day pens markers gratitude">
