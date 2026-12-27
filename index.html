@@ -224,13 +224,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
-    html {
-      font-family: Arial, Helvetica, sans-serif;
-      overflow-x: hidden;
-    }
-    body {
+    html, body {
       font-family: Arial, Helvetica, sans-serif;
       width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      overflow-x: clip;
+      overscroll-behavior-x: none;
+      touch-action: pan-y pinch-zoom;
     }
     .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
       display: inline-block;
@@ -273,13 +274,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <header class="sticky top-0 z-50 bg-club-white border-b border-light-outline-variant shadow-sm">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-20">
-          <a href="/" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-md">
-            <div class="w-11 h-11 rounded-md bg-light-blue border border-light-outline-variant flex items-center justify-center p-1 shrink-0 overflow-hidden">
+          <a href="/" class="flex items-center gap-2.5 sm:gap-3 min-w-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-md">
+            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-md bg-light-blue border border-light-outline-variant flex items-center justify-center p-1 shrink-0 overflow-hidden">
               <img src="logo.webp" alt="Kanti Student Club logo" class="w-full h-full object-contain">
             </div>
-            <div class="flex flex-col">
-              <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-blue leading-none">Kanti Student Club</span>
-              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Learn • Lead • Grow</span>
+            <div class="flex flex-col min-w-0">
+              <span data-design-text-token="headline-sm" class="font-headline text-base sm:text-headline-sm text-dark-blue leading-none truncate">Kanti Student Club</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant truncate">Learn • Lead • Grow</span>
             </div>
           </a>
 
@@ -338,9 +339,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
     </header>
 
-    <main class="flex-1">
+    <main class="flex-1 w-full" style="overflow-x: clip;">
       <!-- Hero Section -->
-      <section class="bg-light-blue py-12 md:py-20 border-b border-light-outline-variant">
+      <section class="bg-light-blue py-12 md:py-20 border-b border-light-outline-variant" style="overflow-x: clip;">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div class="lg:col-span-6 flex flex-col gap-6">
@@ -521,7 +522,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </main>
 
     <!-- Shared Footer -->
-    <footer class="bg-dark-blue text-club-white">
+    <footer class="bg-dark-blue text-club-white w-full" style="overflow-x: clip;">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           <div class="flex flex-col gap-4">
@@ -553,9 +554,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">location_on</span>
                 <span>Kanti Secondary School, Butwal-04, Rupandehi, Nepal</span>
               </li>
-              <li class="flex items-start gap-2.5">
+              <li class="flex items-start gap-2.5 min-w-0">
                 <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">mail</span>
-                <a href="mailto:kantistudentclub0503@gmail.com" class="hover:text-primary-blue transition-colors">kantistudentclub0503@gmail.com</a>
+                <a href="mailto:kantistudentclub0503@gmail.com" class="hover:text-primary-blue transition-colors break-all">kantistudentclub0503@gmail.com</a>
               </li>
             </ul>
           </div>
