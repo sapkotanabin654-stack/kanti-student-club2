@@ -224,8 +224,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
-    html, body {
+    html {
       font-family: Arial, Helvetica, sans-serif;
+      overflow-x: hidden;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      width: 100%;
     }
     .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
       display: inline-block;
@@ -262,7 +267,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </style>
 </head>
 
-<body class="bg-club-white text-ink-text font-body antialiased overflow-x-hidden">
+<body class="bg-club-white text-ink-text font-body antialiased">
   <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
     <!-- Shared Header -->
     <header class="sticky top-0 z-50 bg-club-white border-b border-light-outline-variant shadow-sm">
@@ -303,7 +308,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <span class="inline-flex items-center rounded-full bg-club-white border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm text-dark-blue shrink-0">0 Upcoming</span>
                 </div>
 
-                <div class="divide-y divide-light-outline-variant max-h-[530px] overflow-y-auto" data-stitch-vh="max-h-[530px]===max-h-[60vh]">
+                <div class="divide-y divide-light-outline-variant">
                   <div class="p-6 text-center font-body text-body-sm text-light-on-surface-variant">No new notifications.</div>
                 </div>
 
@@ -356,9 +361,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
 
             <div class="lg:col-span-6 flex items-center justify-center py-6">
-              <div class="orbit-container relative w-[340px] h-[340px] sm:w-[440px] sm:h-[440px] flex items-center justify-center">
+              <div class="orbit-container relative w-[270px] h-[270px] sm:w-[440px] sm:h-[440px] flex items-center justify-center">
                 <!-- Center Club Photo -->
-                <div class="relative z-10 w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-club-white p-1.5 border-4 border-primary-blue shadow-xl overflow-hidden">
+                <div class="relative z-10 w-28 h-28 sm:w-44 sm:h-44 rounded-full bg-club-white p-1.5 border-4 border-primary-blue shadow-xl overflow-hidden">
                   <img src="home.jpeg" alt="Kanti Student Club members collaborating at Kanti Secondary School" class="w-full h-full object-cover object-center rounded-full" loading="eager" fetchpriority="high">
                 </div>
 
@@ -367,32 +372,32 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <!-- Top: President -->
                   <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-auto">
                     <div class="orbit-item flex flex-col items-center">
-                      <img src="alija.jpg" alt="Alija Pokharel, President" class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top border-2 border-primary-blue bg-club-white shadow-md">
-                      <span class="mt-1 px-2 py-0.5 rounded-full bg-club-white/95 border border-light-outline-variant text-[11px] font-semibold text-dark-blue shadow-sm whitespace-nowrap">President</span>
+                      <img src="alija.jpg" alt="Alija Pokharel, President" class="w-14 h-14 sm:w-20 sm:h-20 rounded-full object-cover object-top border-2 border-primary-blue bg-club-white shadow-md">
+                      <span class="mt-1 px-2 py-0.5 rounded-full bg-club-white/95 border border-light-outline-variant text-[10px] sm:text-[11px] font-semibold text-dark-blue shadow-sm whitespace-nowrap">President</span>
                     </div>
                   </div>
 
                   <!-- Right: Vice President -->
                   <div class="absolute top-1/2 right-0 translate-x-1/2 -translate-y-1/2 pointer-events-auto">
                     <div class="orbit-item flex flex-col items-center">
-                      <img src="yugal.jpg" alt="Yugal Panthi, Vice President" class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top border-2 border-primary-blue bg-club-white shadow-md">
-                      <span class="mt-1 px-2 py-0.5 rounded-full bg-club-white/95 border border-light-outline-variant text-[11px] font-semibold text-dark-blue shadow-sm whitespace-nowrap">Vice President</span>
+                      <img src="yugal.jpg" alt="Yugal Panthi, Vice President" class="w-14 h-14 sm:w-20 sm:h-20 rounded-full object-cover object-top border-2 border-primary-blue bg-club-white shadow-md">
+                      <span class="mt-1 px-2 py-0.5 rounded-full bg-club-white/95 border border-light-outline-variant text-[10px] sm:text-[11px] font-semibold text-dark-blue shadow-sm whitespace-nowrap">Vice President</span>
                     </div>
                   </div>
 
                   <!-- Bottom: Vice President -->
                   <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 pointer-events-auto">
                     <div class="orbit-item flex flex-col items-center">
-                      <img src="samir.jpg" alt="Shreedhar Rijal, Vice President" class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top border-2 border-primary-blue bg-club-white shadow-md">
-                      <span class="mt-1 px-2 py-0.5 rounded-full bg-club-white/95 border border-light-outline-variant text-[11px] font-semibold text-dark-blue shadow-sm whitespace-nowrap">Vice President</span>
+                      <img src="samir.jpg" alt="Shreedhar Rijal, Vice President" class="w-14 h-14 sm:w-20 sm:h-20 rounded-full object-cover object-top border-2 border-primary-blue bg-club-white shadow-md">
+                      <span class="mt-1 px-2 py-0.5 rounded-full bg-club-white/95 border border-light-outline-variant text-[10px] sm:text-[11px] font-semibold text-dark-blue shadow-sm whitespace-nowrap">Vice President</span>
                     </div>
                   </div>
 
                   <!-- Left: Secretary -->
                   <div class="absolute top-1/2 left-0 -translate-x-1/2 -translate-y-1/2 pointer-events-auto">
                     <div class="orbit-item flex flex-col items-center">
-                      <img src="aayush.jpg" alt="Aayush Neupane, Secretary" class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top border-2 border-primary-blue bg-club-white shadow-md">
-                      <span class="mt-1 px-2 py-0.5 rounded-full bg-club-white/95 border border-light-outline-variant text-[11px] font-semibold text-dark-blue shadow-sm whitespace-nowrap">Secretary</span>
+                      <img src="aayush.jpg" alt="Aayush Neupane, Secretary" class="w-14 h-14 sm:w-20 sm:h-20 rounded-full object-cover object-top border-2 border-primary-blue bg-club-white shadow-md">
+                      <span class="mt-1 px-2 py-0.5 rounded-full bg-club-white/95 border border-light-outline-variant text-[10px] sm:text-[11px] font-semibold text-dark-blue shadow-sm whitespace-nowrap">Secretary</span>
                     </div>
                   </div>
                 </div>
@@ -577,7 +582,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="mt-10 pt-6 border-t border-primary-blue/30 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-body-sm text-light-blue">
           <p>© 2026 Kanti Student Club. All rights reserved.</p>
           <p>Together we learn, lead, grow and make a difference.</p>
-          <p>Developed and designed by Nabin Sapkota</p>
+          <p><a href="https://www.instagram.com/nabin_06_03/" target="_blank" rel="noopener noreferrer" class="hover:text-primary-blue underline underline-offset-2 transition-colors">Developed and designed by Nabin Sapkota</a></p>
         </div>
       </div>
     </footer>
@@ -678,6 +683,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     if (lightbox && lightboxImg) {
       document.querySelectorAll('main img').forEach((img) => {
+        if (img.closest('.orbit-container')) return;
         img.classList.add('cursor-pointer');
         img.addEventListener('click', (e) => {
           e.stopPropagation();
